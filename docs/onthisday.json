@@ -1,8 +1,8 @@
 {
  "month": 11,
- "day": 28,
- "label": "28 November",
- "computed_at": "2026-11-27T22:03:16+00:00",
+ "day": 29,
+ "label": "29 November",
+ "computed_at": "2026-11-28T21:00:00+00:00",
  "years_checked": [
   1920,
   2025
@@ -11,31 +11,32 @@
   {
    "year": 2025,
    "title": "",
-   "sentence": "जोन सिम्पसनको अर्धशतकमा काठमाडौंले चितवनलाई दियो १४३ रनको लक्ष्य",
+   "sentence": "एनपीएलमा आज दुई खेल : पोखरा र लुम्बिनी, सुदूरपश्चिम र जनकपुर भिड्दै",
    "kind": "top_story",
    "listed": false,
-   "links": 5,
-   "score": 1.792,
+   "links": 6,
+   "score": 1.946,
    "outlets": [
+    "Clickmandu",
     "Imagekhabar",
     "Khabarhub",
     "Nepal News",
     "News of Nepal",
     "Onlinekhabar"
    ],
-   "article_count": 14,
+   "article_count": 16,
    "news": {
-    "title": "जोन सिम्पसनको अर्धशतकमा काठमाडौंले चितवनलाई दियो १४३ रनको लक्ष्य",
-    "url": "https://khabarhub.com/2025/28/888809/",
+    "title": "एनपीएलमा आज दुई खेल : पोखरा र लुम्बिनी, सुदूरपश्चिम र जनकपुर भिड्दै",
+    "url": "https://khabarhub.com/2025/29/889179/",
     "outlet": "Khabarhub",
-    "date": "2025-11-28",
+    "date": "2025-11-29",
     "kind": "top_story"
    }
   },
   {
    "year": 2024,
    "title": "",
-   "sentence": "परराष्ट्रमन्त्री राणा चीन प्रस्थान",
+   "sentence": "रामेछापमा गाडी दुर्घटना हुँदा ५ जनाको मृत्यु",
    "kind": "top_story",
    "listed": false,
    "links": 5,
@@ -49,65 +50,48 @@
    ],
    "article_count": 12,
    "news": {
-    "title": "परराष्ट्रमन्त्री राणा चीन प्रस्थान",
-    "url": "https://www.onlinekhabar.com/2024/11/1575019/foreign-minister-rana-leaves-for-china",
-    "outlet": "Onlinekhabar",
-    "date": "2024-11-28",
+    "title": "रामेछापमा गाडी दुर्घटना हुँदा ५ जनाको मृत्यु",
+    "url": "https://www.imagekhabar.com/news/488404/",
+    "outlet": "Imagekhabar",
+    "date": "2024-11-29",
     "kind": "top_story"
    }
   },
   {
    "year": 2023,
-   "title": "",
-   "sentence": "नयाँ कार्यालयमा प्रधानमन्त्रीले गरे ओलीलाई स्वागत",
-   "kind": "top_story",
-   "listed": false,
-   "links": 5,
-   "score": 1.792,
-   "outlets": [
-    "Clickmandu",
-    "Imagekhabar",
-    "Khabarhub",
-    "News of Nepal",
-    "Onlinekhabar"
+   "title": "Recognition of same-sex unions in Nepal",
+   "sentence": "A village authority in Gandaki Province, Nepal, registers the nation's first same-sex marriage.",
+   "kind": "event",
+   "listed": true,
+   "lead": true,
+   "source": "current_events",
+   "links": 0,
+   "score": 1.4,
+   "also": [
+    {
+     "title": "LGBTQ rights in Nepal",
+     "sentence": "Still, on November 29, 2023 Nepal became the second Asian country (besides Taiwan) to register a same-sex marriage.",
+     "kind": "event"
+    },
+    {
+     "title": "Same-sex marriage in Nepal",
+     "sentence": "However, the couple was issued a \"temporary\" marriage license in their home Lamjung District on 29 November 2023.",
+     "kind": "event"
+    }
    ],
-   "article_count": 6,
    "news": {
-    "title": "नयाँ कार्यालयमा प्रधानमन्त्रीले गरे ओलीलाई स्वागत",
-    "url": "https://www.onlinekhabar.com/2023/11/1398067/the-prime-minister-welcomed-oli-to-the-new-office",
-    "outlet": "Onlinekhabar",
-    "date": "2023-11-28",
-    "kind": "top_story"
-   }
+    "title": "LGBTQ couple in Nepal becomes the 1st to receive official same-sex marriage status",
+    "url": "https://www.nbcnews.com/nbc-out/out-news/lgbtq-couple-nepal-becomes-1st-receive-official-sex-marriage-status-rcna127157",
+    "outlet": "NBC News",
+    "date": "2023-11-29",
+    "kind": "cited"
+   },
+   "url": "https://en.wikipedia.org/wiki/Recognition_of_same-sex_unions_in_Nepal"
   },
   {
    "year": 2022,
    "title": "",
-   "sentence": "थापाथलीको सुकुम्बासी बस्ती हटाउन खोज्दा तनाव",
-   "kind": "top_story",
-   "listed": false,
-   "links": 5,
-   "score": 1.792,
-   "outlets": [
-    "Clickmandu",
-    "Imagekhabar",
-    "Khabarhub",
-    "News of Nepal",
-    "Onlinekhabar"
-   ],
-   "article_count": 13,
-   "news": {
-    "title": "थापाथलीको सुकुम्बासी बस्ती हटाउन खोज्दा तनाव",
-    "url": "https://www.onlinekhabar.com/2022/11/1225609/%e0%a4%a5%e0%a4%be%e0%a4%aa%e0%a4%be%e0%a4%a5%e0%a4%b2%e0%a5%80%e0%a4%95%e0%a5%8b-%e0%a4%b8%e0%a5%81%e0%a4%95%e0%a5%81%e0%a4%ae%e0%a5%8d%e0%a4%ac%e0%a4%be%e0%a4%b8%e0%a5%80%e0%a4%ac%e0%a4%b8%e0%a5%8d",
-    "outlet": "Onlinekhabar",
-    "date": "2022-11-28",
-    "kind": "top_story"
-   }
-  },
-  {
-   "year": 2021,
-   "title": "",
-   "sentence": "ओमिक्रोन भेरियन्टको त्रास : दक्षिण अफ्रिकी नागरिकलाई नेपाल प्रवेशमा रोक",
+   "sentence": "कपिलवस्तुमा ३७ हजार बढी मत बदर",
    "kind": "top_story",
    "listed": false,
    "links": 5,
@@ -121,17 +105,61 @@
    ],
    "article_count": 7,
    "news": {
-    "title": "ओमिक्रोन भेरियन्टको त्रास : दक्षिण अफ्रिकी नागरिकलाई नेपाल प्रवेशमा रोक",
-    "url": "https://www.onlinekhabar.com/2021/11/1045345/%e0%a4%93%e0%a4%ae%e0%a4%bf%e0%a4%95%e0%a5%8d%e0%a4%b0%e0%a5%8b%e0%a4%a8-%e0%a4%ad%e0%a5%87%e0%a4%b0%e0%a4%bf%e0%a4%af%e0%a4%a8%e0%a5%8d%e0%a4%9f%e0%a4%95%e0%a5%8b-%e0%a4%a4%e0%a5%8d%e0%a4%b0%e0%a4%be",
-    "outlet": "Onlinekhabar",
-    "date": "2021-11-28",
+    "title": "कपिलवस्तुमा ३७ हजार बढी मत बदर",
+    "url": "https://newsofnepal.com/2022/11/29/539905/",
+    "outlet": "News of Nepal",
+    "date": "2022-11-29",
     "kind": "top_story"
    }
   },
   {
+   "year": 2021,
+   "title": "Communist Party of Nepal (Unified Marxist–Leninist)",
+   "sentence": "The 10th National Convention of the party was held in Chitwan between 26 and 29 November 2021 with K.",
+   "kind": "event",
+   "listed": false,
+   "description": "Political party in Nepal",
+   "lead": false,
+   "links": 0,
+   "score": 0.4,
+   "also": [],
+   "news": {
+    "title": "Tourism flourishing in National Park",
+    "url": "https://english.nepalnews.com/s/travel-tourism/tourism-flourishing-in-national-park/",
+    "outlet": "Nepal News English",
+    "date": "2021-11-29",
+    "kind": "archive"
+   },
+   "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Nepal_(Unified_Marxist–Leninist)"
+  },
+  {
    "year": 2020,
    "title": "",
-   "sentence": "नेकपा सचिवालय बैठकमा अध्यक्ष ओलीको जवाफ पेस",
+   "sentence": "उद्योग वाणिज्य महासंघको वरिष्ठ उपाध्यक्षमा चन्द्र ढकाल विजयी",
+   "kind": "top_story",
+   "listed": false,
+   "links": 5,
+   "score": 1.792,
+   "outlets": [
+    "Clickmandu",
+    "Imagekhabar",
+    "Khabarhub",
+    "News of Nepal",
+    "Onlinekhabar"
+   ],
+   "article_count": 16,
+   "news": {
+    "title": "उद्योग वाणिज्य महासंघको वरिष्ठ उपाध्यक्षमा चन्द्र ढकाल विजयी",
+    "url": "https://www.onlinekhabar.com/2020/11/912160/%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2-%e0%a4%89%e0%a4%a6%e0%a5%8d%e0%a4%af%e0%a5%8b%e0%a4%97-%e0%a4%b5%e0%a4%be%e0%a4%a3%e0%a4%bf%e0%a4%9c%e0%a5%8d%e0%a4%af-%e0%a4%ae%e0%a4%b9%e0%a4%be",
+    "outlet": "Onlinekhabar",
+    "date": "2020-11-28",
+    "kind": "top_story"
+   }
+  },
+  {
+   "year": 2019,
+   "title": "",
+   "sentence": "साग पुरुष भलिबल–आज नेपाल भारतसँग खेल्दै",
    "kind": "top_story",
    "listed": false,
    "links": 4,
@@ -142,33 +170,33 @@
     "News of Nepal",
     "Onlinekhabar"
    ],
-   "article_count": 19,
+   "article_count": 11,
    "news": {
-    "title": "नेकपा सचिवालय बैठकमा अध्यक्ष ओलीको जवाफ पेस",
-    "url": "https://www.imagekhabar.com/news/191999/",
-    "outlet": "Imagekhabar",
-    "date": "2020-11-28",
+    "title": "साग पुरुष भलिबल–आज नेपाल भारतसँग खेल्दै",
+    "url": "https://khabarhub.com/2019/29/105238/",
+    "outlet": "Khabarhub",
+    "date": "2019-11-29",
     "kind": "top_story"
    }
   },
   {
-   "year": 2019,
-   "title": "Astha Raut",
-   "sentence": "Her second album Aadhar 2 was launched on 28 November 2019.",
+   "year": 2018,
+   "title": "Gagan Thapa",
+   "sentence": "Thapa was critical of the Information Technology Bill on grounds of it \"curtailing the fundamental rights of people to freedom of expression and opinion, and was hence against the spirit of the constitution.\" On 29 November 2018, Thapa had called for a civil disobedience against the 4 day odd-even traffic rule issued to manage the Asia Pacific Summit 2018 by the government.",
    "kind": "event",
    "listed": false,
-   "description": "Nepalese singer",
-   "lead": true,
+   "description": "Nepali politician (born 1976)",
+   "lead": false,
    "links": 0,
-   "score": 0.9,
+   "score": 0.6,
    "also": [],
    "news": null,
-   "url": "https://en.wikipedia.org/wiki/Astha_Raut"
+   "url": "https://en.wikipedia.org/wiki/Gagan_Thapa"
   },
   {
-   "year": 2018,
+   "year": 2017,
    "title": "",
-   "sentence": "एक किलो नक्कली सुनसहित तीनजना पक्राउ",
+   "sentence": "अर्घाखाँची जाँदै गरेको बस त्रिशूलीमा खस्यो, ६ काे मृत्यु",
    "kind": "top_story",
    "listed": false,
    "links": 4,
@@ -179,91 +207,72 @@
     "News of Nepal",
     "Onlinekhabar"
    ],
-   "article_count": 5,
+   "article_count": 10,
    "news": {
-    "title": "एक किलो नक्कली सुनसहित तीनजना पक्राउ",
-    "url": "https://www.imagekhabar.com/news/8169/",
-    "outlet": "Imagekhabar",
-    "date": "2018-11-27",
+    "title": "अर्घाखाँची जाँदै गरेको बस त्रिशूलीमा खस्यो, ६ काे मृत्यु",
+    "url": "https://www.onlinekhabar.com/2017/11/642481/%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%98%e0%a4%be%e0%a4%96%e0%a4%be%e0%a4%81%e0%a4%9a%e0%a5%80-%e0%a4%9c%e0%a4%be%e0%a4%81%e0%a4%a6%e0%a5%88-%e0%a4%97%e0%a4%b0%e0%a5%87%e0%a4%95%e0%a5%8b-%e0%a4%ac",
+    "outlet": "Onlinekhabar",
+    "date": "2017-11-29",
     "kind": "top_story"
    }
   },
   {
-   "year": 2017,
-   "title": "Aircraft Museum Kathmandu",
-   "sentence": "This museum was officially opened to public on 28 November, 2017.",
-   "kind": "event",
-   "listed": false,
-   "description": "Aviation museum in Kathmandu, Nepal",
-   "lead": true,
-   "links": 0,
-   "score": 1.0,
-   "also": [],
-   "news": {
-    "title": "An advice to the EU: Krishna Pahadi in Kantipur, 30 November 2017",
-    "url": "https://archive.nepalitimes.com/an-advice-to-the-eu",
-    "outlet": "Nepali Times #886",
-    "date": "2017-12-01",
-    "kind": "nepalitimes"
-   },
-   "url": "https://en.wikipedia.org/wiki/Aircraft_Museum_Kathmandu"
-  },
-  {
    "year": 2016,
-   "title": "United Nations High Commissioner for Refugees",
-   "sentence": "Three UNHCR workers - one from Sudan and two from Nepal - are kidnapped by unidentified gunmen in Geneina, the capital of the West Darfur state.",
-   "kind": "event",
-   "listed": true,
-   "lead": true,
-   "source": "current_events",
-   "links": 0,
-   "score": 1.0,
-   "also": [],
+   "title": "",
+   "sentence": "Constitution Amendment: Ruling ally Congress wants Madheshi Morcha to own govt proposal",
+   "kind": "top_story",
+   "listed": false,
+   "links": 2,
+   "score": 1.099,
+   "outlets": [
+    "Imagekhabar",
+    "Onlinekhabar English"
+   ],
+   "article_count": 8,
    "news": {
-    "title": "Sudan workers abducted darfur",
-    "url": "http://www.aljazeera.com/news/2016/11/sudan-workers-abducted-darfur-161128142415408.html",
-    "outlet": "Al Jazeera",
-    "date": "2016-11-28",
-    "kind": "current_events"
-   },
-   "url": "https://en.wikipedia.org/wiki/United_Nations_High_Commissioner_for_Refugees"
+    "title": "Constitution Amendment: Ruling ally Congress wants Madheshi Morcha to own govt proposal",
+    "url": "https://english.onlinekhabar.com/constitution-amendment-ruling-ally-congress-wants-madheshi-morcha-govt-proposal.html",
+    "outlet": "Onlinekhabar English",
+    "date": "2016-11-29",
+    "kind": "top_story"
+   }
   },
   {
    "year": 2015,
    "title": "",
-   "sentence": "नाकाबन्दीको विरोधमा चक्रपथमा विद्यार्थीको मानव साङलो (फोटो फिचरसहित)",
-   "kind": "top_story",
-   "listed": false,
-   "links": 1,
-   "score": 0.693,
-   "outlets": [
-    "Onlinekhabar"
-   ],
-   "article_count": 4,
-   "news": {
-    "title": "नाकाबन्दीको विरोधमा चक्रपथमा विद्यार्थीको मानव साङलो (फोटो फिचरसहित)",
-    "url": "https://www.onlinekhabar.com/2015/11/355612/%e0%a4%a8%e0%a4%be%e0%a4%95%e0%a4%be%e0%a4%ac%e0%a4%a8%e0%a5%8d%e0%a4%a6%e0%a5%80%e0%a4%95%e0%a5%8b-%e0%a4%b5%e0%a4%bf%e0%a4%b0%e0%a5%8b%e0%a4%a7%e0%a4%ae%e0%a4%be-%e0%a4%9a%e0%a4%95%e0%a5%8d-2",
-    "outlet": "Onlinekhabar",
-    "date": "2015-11-27",
-    "kind": "top_story"
-   }
-  },
-  {
-   "year": 2014,
-   "title": "",
-   "sentence": "Back to work: When the government went into hibernation for the SAARC Summit last week, Dialogue Committee Chair Baburam Bhattarai tweeted that since nothing…",
+   "sentence": "Enough is enough: As the tortuous negotiations over Madhesi demands for changes in the constitution drag on in Kathmandu, and 28 million people reel under a…",
    "kind": "weekly",
    "listed": false,
    "links": 0,
    "score": 0.3,
    "url": "",
    "news": {
-    "title": "Back to work: When the government went into hibernation for the SAARC Summit last week, Dialogue Committee Chair Baburam Bhattarai tweeted that since nothing…",
-    "url": "https://archive.nepalitimes.com/back-to-work",
-    "outlet": "Nepali Times #734",
-    "date": "2014-11-28",
+    "title": "Enough is enough: As the tortuous negotiations over Madhesi demands for changes in the constitution drag on in Kathmandu, and 28 million people reel under a…",
+    "url": "https://archive.nepalitimes.com/enough-is-enough",
+    "outlet": "Nepali Times #785",
+    "date": "2015-12-04",
     "kind": "nepalitimes"
    }
+  },
+  {
+   "year": 2014,
+   "title": "Communist Party of Nepal (Revolutionary Maoist)",
+   "sentence": "The new party was formed on 29 November 2014 as the Communist Party of Nepal Maoist.",
+   "kind": "event",
+   "listed": false,
+   "description": "Nepalese political party founded in 2014",
+   "lead": true,
+   "links": 0,
+   "score": 0.7,
+   "also": [],
+   "news": {
+    "title": "Nepal’s sick hospitals: Kantipur, 29 November",
+    "url": "https://archive.nepalitimes.com/nepals-sick-hospitals",
+    "outlet": "Nepali Times #735",
+    "date": "2014-12-05",
+    "kind": "nepalitimes"
+   },
+   "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Nepal_(Revolutionary_Maoist)"
   },
   {
    "year": 2013,
@@ -284,23 +293,23 @@
   },
   {
    "year": 2012,
-   "title": "CNN",
-   "sentence": "CNN publish a list of the top 10 CNN Heroes of 2012. Pushpa Basnet, a social worker from Nepal, is listed among others.",
+   "title": "Manisha Koirala",
+   "sentence": "On 29 November 2012, media news reported that Koirala had been diagnosed with ovarian cancer.",
    "kind": "event",
-   "listed": true,
-   "lead": true,
-   "source": "current_events",
+   "listed": false,
+   "description": "Nepalese actress (born 1970)",
+   "lead": false,
    "links": 0,
-   "score": 1.0,
+   "score": 0.4,
    "also": [],
    "news": {
-    "title": "Jeff Zucker CNN President: Network Officially Hires Former NBC Universal Chief",
-    "url": "https://www.huffingtonpost.com/2012/11/29/jeff-zucker-cnn-chief-network-hires-former-nbcuniversal-ceo_n_2211447.html",
-    "outlet": "HuffPost",
+    "title": "Manisha Koirala diagnosed with cancer: Reports",
+    "url": "https://timesofindia.indiatimes.com/entertainment/bollywood/news-interviews/Manisha-Koirala-diagnosed-with-cancer-Reports/articleshow/17414131.cms",
+    "outlet": "The Times of India",
     "date": "2012-11-29",
     "kind": "cited"
    },
-   "url": "https://en.wikipedia.org/wiki/CNN"
+   "url": "https://en.wikipedia.org/wiki/Manisha_Koirala"
   },
   {
    "year": 2011,
@@ -338,35 +347,38 @@
   },
   {
    "year": 2009,
-   "title": "",
-   "sentence": "Held hostage: It is pretty obvious what all the petrol queues, the harvest seizures, land grabs, extortion and hotel strikes are leading up to: the nationwide…",
-   "kind": "weekly",
-   "listed": false,
+   "title": "Mount Everest",
+   "sentence": "Nepal announces it will hold a cabinet meeting on Mount Everest to highlight the effect of global warming on glaciers.",
+   "kind": "event",
+   "listed": true,
+   "lead": true,
+   "source": "current_events",
    "links": 0,
-   "score": 0.3,
-   "url": "",
+   "score": 1.4,
+   "also": [],
    "news": {
-    "title": "Held hostage: It is pretty obvious what all the petrol queues, the harvest seizures, land grabs, extortion and hotel strikes are leading up to: the nationwide…",
-    "url": "https://archive.nepalitimes.com/held-hostage-1",
-    "outlet": "Nepali Times #479",
-    "date": "2009-12-04",
-    "kind": "nepalitimes"
-   }
+    "title": "BBC report",
+    "url": "http://news.bbc.co.uk/1/hi/world/south_asia/8385170.stm",
+    "outlet": "BBC",
+    "date": "2009-11-29",
+    "kind": "current_events"
+   },
+   "url": "https://en.wikipedia.org/wiki/Mount_Everest"
   },
   {
    "year": 2008,
    "title": "",
-   "sentence": "Disunion: Labour disputes and industrial insecurity are scaring away investors",
+   "sentence": "Red carpet: If Nepal's tourism slogan ('the visitor is god') is anything to go by, we've had an entire pantheon of foreign dignitaries passing through…",
    "kind": "weekly",
    "listed": false,
    "links": 0,
    "score": 0.3,
    "url": "",
    "news": {
-    "title": "Disunion: Labour disputes and industrial insecurity are scaring away investors",
-    "url": "https://archive.nepalitimes.com/disunion",
-    "outlet": "Nepali Times #427",
-    "date": "2008-11-28",
+    "title": "Red carpet: If Nepal's tourism slogan ('the visitor is god') is anything to go by, we've had an entire pantheon of foreign dignitaries passing through…",
+    "url": "https://archive.nepalitimes.com/red-carpet",
+    "outlet": "Nepali Times #428",
+    "date": "2008-12-05",
     "kind": "nepalitimes"
    }
   },
@@ -424,7 +436,7 @@
   {
    "year": 2003,
    "title": "",
-   "sentence": "PM Thapa in Bangkok: Prime Minister Surya Bahadur Thapa arrived in Bangkok Friday evening en route to Bhutan for discussions on the forthcoming 12th SAARC summit in Pakistan in January next year, Radio Nepal said.",
+   "sentence": "Maoists withdraw strike: Maoist students Saturday withdrew an indefinite strike in schools in Bheri and Karnali anchals in far west Nepal to press for the release of central student leaders, including general secretary Himal Sharma, Kantipur FM said quoting a statement of the student organisation.",
    "kind": "day_news",
    "listed": false,
    "links": 0,
@@ -433,32 +445,32 @@
    "also": [
     {
      "title": "",
-     "sentence": "Nepal police releases media policy",
+     "sentence": "RPP dispute will not affect govt.",
      "kind": "day_news"
     },
     {
      "title": "",
-     "sentence": "King, Queen grace swayambar",
+     "sentence": "Maoists kill policeman",
      "kind": "day_news"
     },
     {
      "title": "",
-     "sentence": "Bar Association to seek clarification",
+     "sentence": "TAN celebrates golden jubilee",
      "kind": "day_news"
     }
    ],
    "news": {
-    "title": "PM Thapa in Bangkok",
-    "url": "https://web.archive.org/web/20040430164012/http://www.nepalnews.com.np:80/archive/2003/november/arc927.htm",
+    "title": "Maoists withdraw strike",
+    "url": "https://web.archive.org/web/20040224203241/http://www.nepalnews.com.np:80/archive/2003/november/arc928.htm",
     "outlet": "nepalnews.com",
-    "date": "2003-11-28",
+    "date": "2003-11-29",
     "kind": "wayback"
    }
   },
   {
    "year": 2002,
    "title": "",
-   "sentence": "Sixteen journalists, HR activists file case for compensation: Sixteen journalists and human rights activists filed a case at the Kathmandu district court Thursday claiming that they were detained illegally and were tortured in custody during the period of emergency rule in the country.",
+   "sentence": "Indian scholarship scheme for Nepal: India has launched a new scholarship scheme for Nepali students called the Golden Jubilee Scholarship Scheme and has been launched to mark the Golden Jubilee of Indo-Nepal Economic Cooperation which commenced in 1951-52, the Indian Embassy said Friday.",
    "kind": "day_news",
    "listed": false,
    "links": 0,
@@ -467,43 +479,59 @@
    "also": [
     {
      "title": "",
-     "sentence": "King issues three ordinances",
+     "sentence": "Eight Maoists killed, other details",
      "kind": "day_news"
     },
     {
      "title": "",
-     "sentence": "10 Maoists killed",
+     "sentence": "NC clarification",
      "kind": "day_news"
     },
     {
      "title": "",
-     "sentence": "Maoists attack academy in capital",
+     "sentence": "SAFTA meet begins",
      "kind": "day_news"
     }
    ],
    "news": {
-    "title": "Sixteen journalists, HR activists file case for compensation",
-    "url": "https://web.archive.org/web/20021201102514/http://www.nepalnews.com.np:80/archive/2002/november/arc536.htm",
+    "title": "Indian scholarship scheme for Nepal",
+    "url": "https://web.archive.org/web/20030315133926/http://www.nepalnews.com.np:80/archive/2002/november/arc537.htm",
     "outlet": "nepalnews.com",
-    "date": "2002-11-28",
+    "date": "2002-11-29",
     "kind": "wayback"
    }
   },
   {
    "year": 2001,
    "title": "",
-   "sentence": "Policeman injured in Charikot attack: One policeman was injured in an attack on a police outpost in Charikot overnight in continuing rebel violence, state-owned Radio Nepal said.",
+   "sentence": "Curfew slapped in Gorkha and Salyan: A night curfew has been slapped on Gorkha Bazzar and Khalanga, the district headquarters of Salyan district Thursday, state-owned Radio Nepal said quoting the local administration.",
    "kind": "day_news",
    "listed": false,
    "links": 0,
    "score": 0.5,
    "url": "",
-   "also": [],
+   "also": [
+    {
+     "title": "",
+     "sentence": "CPN-UML holds Maoists responsible for current situation",
+     "kind": "day_news"
+    },
+    {
+     "title": "",
+     "sentence": "Eleven Maoists killed in Dang",
+     "kind": "day_news"
+    },
+    {
+     "title": "",
+     "sentence": "PM Deuba inaugurates 5th Nepal-China Non-governmental Cooperation Forum meet",
+     "kind": "day_news"
+    }
+   ],
    "news": {
-    "title": "Policeman injured in Charikot attack",
+    "title": "Curfew slapped in Gorkha and Salyan",
     "url": "https://web.archive.org/web/20011212154252/http://www.nepalnews.com.np:80/archive/2001/november/arc298.htm",
     "outlet": "nepalnews.com",
-    "date": "2001-11-28",
+    "date": "2001-11-29",
     "kind": "wayback"
    }
   },
@@ -525,52 +553,66 @@
    }
   },
   {
-   "year": 1973,
-   "title": "Shanti Stupa, Pokhara",
-   "sentence": "On 28 November 1973, the prayer hall, with the statue of the Buddha, and the Guest House were set up.",
+   "year": 1998,
+   "title": "Pushkar Shah",
+   "sentence": "On November 29, 1998 he set off from Dolakha Town, Nepal at the age of 25, for a world bicycle trek.",
    "kind": "event",
    "listed": false,
-   "description": "Peace pagoda in Pokhara, Nepal",
-   "lead": false,
-   "links": 0,
-   "score": 0.4,
-   "also": [],
-   "news": null,
-   "url": "https://en.wikipedia.org/wiki/Shanti_Stupa,_Pokhara"
-  },
-  {
-   "year": 1936,
-   "title": "Phatteman Rajbhandari",
-   "sentence": "Phatteman Rajbhandari (November 28, 1936 – September 9, 2013), an iconic voice in Nepali music, was a popular vocalist and musician of Nepal known for prominent songs such as \"Marna Baru Garho Hunna\", \"Banai Khayo Dadelo Ley\", \"Yesto Pani Hudo Raichha\", \"Sannani ko Galai Ma\" and \"Rato Ra Chandra\".",
-   "kind": "birth",
-   "listed": false,
-   "description": "Nepali musician",
+   "description": "",
    "lead": true,
    "links": 0,
    "score": 0.0,
    "also": [],
    "news": null,
-   "url": "https://en.wikipedia.org/wiki/Phatteman_Rajbhandari"
+   "url": "https://en.wikipedia.org/wiki/Pushkar_Shah"
   },
   {
-   "year": 1924,
-   "title": "Human rights in Nepal",
-   "sentence": "Slavery in Nepal was banned 28 November 1924, and the law was enforced in 1925.",
+   "year": 1945,
+   "title": "Juddha Shumsher Jung Bahadur Rana",
+   "sentence": "Field Marshal Shri Shri Shri Maharaja Sir Juddha Shumsher Jung Bahadur Rana (Nepali: जुद्ध शम्शेर जङ्गबहादुर राणा) GCB GCSI GCIE (19 April 1875 in Narayanhity Palace, Kathmandu – 20 November 1952 in Dehradun, India) was the Prime Minister of Nepal from 1 September 1932 to 29 November 1945 as the head of the Rana dynasty.",
    "kind": "event",
    "listed": false,
-   "description": "",
-   "lead": false,
+   "description": "Prime Minister of Nepal from 1932 to 1945",
+   "lead": true,
    "links": 0,
-   "score": 1.0,
+   "score": 0.0,
    "also": [
     {
-     "title": "Slavery in Asia",
-     "sentence": "Slavery in Nepal was banned 28 November 1924, and the law was enforced in 1925.",
+     "title": "Padma Shumsher Jung Bahadur Rana",
+     "sentence": "Maharaja Sir Padma Shumsher Jung Bahadur Rana (Nepali: पद्म शम्शेर जङ्गबहादुर राणा; 5 December 1882 – Calcutta, India, 11 April 1961) was the hereditary prime minister of Nepal and Maharaja of Lamjung and Kaski from 29 November 1945 to 30 April 1948 as the head of the Rana dynasty.",
      "kind": "event"
     }
    ],
    "news": null,
-   "url": "https://en.wikipedia.org/wiki/Human_rights_in_Nepal"
+   "url": "https://en.wikipedia.org/wiki/Juddha_Shumsher_Jung_Bahadur_Rana"
+  },
+  {
+   "year": 1935,
+   "title": "Nisthananda Bajracharya",
+   "sentence": "Nisthananda Bajracharya (Nepali: निष्ठानन्द बज्राचार्य) (9 December 1858 – 29 November 1935) was a Nepalese writer who marked a turning point in Nepal Bhasa literature by breaking away from the classical style and writing prose in colloquial language.",
+   "kind": "death",
+   "listed": false,
+   "description": "Nepalese writer (1858–1935)",
+   "lead": true,
+   "links": 0,
+   "score": 0.0,
+   "also": [],
+   "news": null,
+   "url": "https://en.wikipedia.org/wiki/Nisthananda_Bajracharya"
+  },
+  {
+   "year": 1927,
+   "title": "Kedar Nath Neupane",
+   "sentence": "Kedar Nath Neupane (Nepali: केदारनाथ न्यौपाने) (29 November 1927 - 13 October 1971) was a Nepalese educator and author.",
+   "kind": "birth",
+   "listed": false,
+   "description": "Nepalese educator and author",
+   "lead": true,
+   "links": 0,
+   "score": 0.0,
+   "also": [],
+   "news": null,
+   "url": "https://en.wikipedia.org/wiki/Kedar_Nath_Neupane"
   }
  ]
 }

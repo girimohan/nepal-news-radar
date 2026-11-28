@@ -101,13 +101,13 @@
 "headline": "सार्वजनिक यातायातमा चोरी र पाकेटमारी गर्ने १२१ जना पक्राउ",
 "last_seen": "2026-11-28",
 "terms": [
-"पाकेटमारी",
-"पक्राउ",
+"सार्वजनिक",
 "जना",
 "यातायात",
 "चोरी",
+"पक्राउ",
 "121",
-"सार्वजनिक",
+"पाकेटमारी",
 "दुर्व्यवहार"
 ],
 "urls": [
@@ -199,29 +199,31 @@
 },
 "026ebe3395": {
 "by_day": {
-"2026-11-27": 2
+"2026-11-27": 2,
+"2026-11-28": 3
 },
 "first_seen": "2026-11-27",
 "headline": "India champions , Sri Lanka runners - up as Odisha CM Mohan Majhi closes curtains on BIMSTEC U - 23 athletics meet 2026",
-"last_seen": "2026-11-27",
+"last_seen": "2026-11-28",
 "terms": [
-"india",
-"bimstec",
+"close",
+"2026",
+"mohan",
 "athletic",
-"100m",
-"gold",
-"toppo",
-"women",
-"hurdl",
-"extend",
-"sabita",
-"lead",
-"win",
+"runner",
+"majhi",
+"sri",
+"cm",
+"india",
+"meet",
+"bimstec",
+"lanka",
 "champion",
 "odisha"
 ],
 "urls": [
-"https://indiagazette.com/news/279460379/bimstec-under-23-athletics-day-2-sabita-toppo-wins-women-100m-hurdles-gold-as-india-extend-lead",
+"https://myanmarnews.net/news/279468285/india-champions-sri-lanka-runners-up-as-odisha-cm-mohan-majhi-closes-curtains-on-bimstec-u-23-athletics-meet-2026",
+"https://nepalnational.com/news/279468285/india-champions-sri-lanka-runners-up-as-odisha-cm-mohan-majhi-closes-curtains-on-bimstec-u-23-athletics-meet-2026",
 "https://srilankasource.com/news/279468285/india-champions-sri-lanka-runners-up-as-odisha-cm-mohan-majhi-closes-curtains-on-bimstec-u-23-athletics-meet-2026"
 ]
 },
@@ -590,26 +592,25 @@
 "2026-11-28": 3
 },
 "first_seen": "2026-11-28",
-"headline": "स्थानीय चुनावमा गुटबन्दीभन्दा माथि उठेर तल्लो तहकै सिफारिसका आधारमा उम्मेदवार छान्नुपर्छ : योगेश भट्टराई",
+"headline": "योगेश भट्टराईको टिप्पणी- बालेन जासुसी उपन्यासको पात्रजस्तो",
 "last_seen": "2026-11-28",
 "terms": [
-"जासुसी",
-"टिप्पणी",
 "उपन्यास",
-"भट्टराई",
-"योगेश",
-"मौनता",
-"प्रधानमन्त्री",
-"योगेशकाे",
-"भिडिओ",
-"अदृश्य",
+"टिप्पणी",
+"जासुसी",
 "शाह",
 "जस्तो",
+"भिडिओ",
+"मौनता",
+"अदृश्य",
+"योगेशकाे",
 "पात्र",
-"पात्रजस्तो"
+"प्रधानमन्त्री",
+"भट्टराई",
+"योगेश",
+"बालेन"
 ],
 "urls": [
-"https://annapurnapost.com/story/512165",
 "https://nepalpress.com/2026/11/28/785257/yogeshs-comment-prime-minister-shahs-silence-is-invisible-like-a-character-in-a-spy-novel",
 "https://onlinekhabar.com/2026/11/2066910/yogesh-bhattarais-comment-balen-is-like-a-character-in-a-detective-novel"
 ]
@@ -742,6 +743,35 @@
 "urls": [
 "https://english.nepalnews.com/s/nation/nepal-reaffirms-commitment-to-chemical-weapons-convention-at-opcw-conference",
 "https://theannapurnaexpress.com/story/69099"
+]
+},
+"08683d3e42": {
+"by_day": {
+"2026-11-28": 3
+},
+"first_seen": "2026-11-28",
+"headline": "Rs 7 crore digital arrest : ED files supplementary charge sheet against 7 in offence against industrialist Oswal",
+"last_seen": "2026-11-28",
+"terms": [
+"oswal",
+"ed",
+"arrest",
+"rs",
+"digital",
+"crore",
+"supplementary",
+"charge",
+"sheet",
+"industrialist",
+"offence",
+"fil",
+"accus",
+"fraud"
+],
+"urls": [
+"https://avenuemail.in/ed-files-supplementary-charge-sheet-against-seven-in-oswal-digital-arrest-case",
+"https://prokerala.com/news/articles/a1842258.html",
+"https://rediff.com/news/report/ed-finds-nepal-mans-role-in-ludhiana-industrialists-digital-arrest-case/20261128.htm"
 ]
 },
 "090e8d4746": {
@@ -1167,10 +1197,10 @@
 "terms": [
 "swimm",
 "top",
-"event",
 "wrap",
 "record-shatter",
-"bagmati"
+"bagmati",
+"event"
 ],
 "urls": [
 "https://kathmandupost.com/sports/2026/11/28/record-shattering-swimming-events-wrap-up-with-bagmati-on-top"
@@ -1329,27 +1359,31 @@
 },
 "0fe6526735": {
 "by_day": {
-"2026-11-28": 2
+"2026-11-28": 3
 },
 "first_seen": "2026-11-28",
-"headline": "होल्डिङ सेन्टरमा आश्रितहरूले मन्त्री रावललाई बुझाए ६ बुँदे मागपत्र",
+"headline": "दुई दिनसम्म भोक्कै राखेर मन्त्री रावलले सुकुम्बासीलाई फेरि भनिन्- तपाईंहरूलाई काठमाडौँमा बस्ने ठाउँ छैन",
 "last_seen": "2026-11-28",
 "terms": [
-"सेन्टर",
-"मन्त्री",
 "रावल",
-"होल्डिङ",
-"बुझाए",
-"बुँदे",
-"मागपत्र",
-"आश्रित",
-"पुगिन्",
+"मन्त्री",
 "सुकुम्बासी",
-"फकाउन"
+"भनिन्",
+"बस्ने",
+"राखेर",
+"काठमाडौँ",
+"भोक्कै",
+"दिन",
+"तपाईं",
+"ठाउँ",
+"फेरि",
+"पुगिन्",
+"सेन्टर"
 ],
 "urls": [
 "https://annapurnapost.com/story/512182",
-"https://setopati.com/social/403602"
+"https://deshsanchar.com/2026/11/28/1257338",
+"https://setopati.com/social/403605"
 ]
 },
 "105a4c159f": {
@@ -1610,16 +1644,16 @@
 "निर्वाचन",
 "पौडेल",
 "आग्रह",
-"हुन",
-"कार्यकर्ता",
 "केन्द्रित",
 "कांग्रेस",
+"कार्यकर्ता",
 "नेता",
+"हुन",
 "तह",
-"पार्टी",
-"लाग्नुपर्छः",
 "एकजुट",
-"महामन्त्री"
+"पङ्क्ति",
+"पार्टी",
+"लाग्नुपर्छः"
 ],
 "urls": [
 "https://mirmireonline.com/2026/11/28/320921",
@@ -1663,20 +1697,20 @@
 "headline": "Displaced families protest as Bode holding centre faces eviction deadline",
 "last_seen": "2026-11-28",
 "terms": [
-"bode",
+"centre",
 "hold",
 "famili",
-"centre",
-"displac",
 "eviction",
-"food",
+"displac",
+"bode",
 "squatter",
+"food",
 "roadside",
-"deadline",
-"fac",
 "protest",
+"fac",
+"deadline",
 "face",
-"stopp"
+"supply"
 ],
 "urls": [
 "https://english.khabarhub.com/2026/28/577378",
@@ -1693,14 +1727,14 @@
 "headline": "आइजनकोटलाई पहिले प्रधानमन्त्री बनाउन नेतन्याहू तयार, तर विपक्षीलाई छैन विश्वास",
 "last_seen": "2026-11-28",
 "terms": [
-"प्रधानमन्त्री",
+"तयार",
 "पहि",
 "विपक्षी",
-"बनाउन",
-"नेतन्याहू",
-"तयार",
 "विश्वास",
-"आइजनकोट"
+"बनाउन",
+"प्रधानमन्त्री",
+"आइजनकोट",
+"नेतन्याहू"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2067001/netanyahu-ready-to-make-eisenkot-prime-minister-first-but-opposition-not-confident"
@@ -1763,13 +1797,13 @@
 "headline": "शिक्षक सेवा आयोगको परीक्षामा २० थान मोबाइल जफत",
 "last_seen": "2026-11-28",
 "terms": [
-"थान",
-"आयोग",
-"परीक्षा",
 "शिक्षक",
+"सेवा",
+"आयोग",
+"थान",
 "मोबाइल",
-"जफत",
-"सेवा"
+"परीक्षा",
+"जफत"
 ],
 "urls": [
 "https://khabarhub.com/2026/28/1052597",
@@ -1811,11 +1845,11 @@
 "last_seen": "2026-11-28",
 "terms": [
 "मृत्यु",
+"इटहरी",
 "बस",
-"वृद्ध",
-"वर्षीय",
 "ठक्कर",
-"इटहरी"
+"वृद्ध",
+"वर्षीय"
 ],
 "urls": [
 "https://annapurnapost.com/story/512177"
@@ -1986,16 +2020,16 @@
 "headline": "संविधानले दियो निःशुल्क आधारभूत स्वास्थ्यको हक, सरकार भन्छ- बजेटले धान्दैन",
 "last_seen": "2026-11-28",
 "terms": [
-"स्वास्थ्य",
-"बजेट",
-"आधारभूत",
-"भन्छ",
-"दियो",
 "हक",
-"धान्दैन",
 "संविधान",
 "सरकार",
-"निःशुल्क"
+"निःशुल्क",
+"आधारभूत",
+"बजेट",
+"स्वास्थ्य",
+"धान्दैन",
+"दियो",
+"भन्छ"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2066578/the-constitution-provides-the-right-to-free-basic-healthcare-but-the-government-says-the-budget-cannot-cover-it"
@@ -2172,29 +2206,30 @@
 },
 "1ee81f73cd": {
 "by_day": {
-"2026-11-28": 4
+"2026-11-28": 5
 },
 "first_seen": "2026-11-28",
-"headline": "सेवाग्राहीसँग घुस लिइरहेको भिडियो भाइरल भएपछि दुई ट्राफिक प्रहरी निलम्बित",
+"headline": "घुस लिएको भिडियो भाइरल भएपछि बाँकेमा दुई जना ट्राफिक प्रहरी निलम्बित",
 "last_seen": "2026-11-28",
 "terms": [
 "ट्राफिक",
-"निलम्बित",
 "प्रहरी",
+"निलम्बित",
 "सेवाग्राही",
-"भिडियो",
-"घुस",
-"भाइरल",
-"भएपछि",
-"लिए",
-"रकम",
-"जवान",
 "असुल्ने",
-"लिइरहे",
-"आर्थिक"
+"रकम",
+"भाइरल",
+"घुस",
+"भएपछि",
+"भिडियो",
+"लिए",
+"दुईजना",
+"निलम्बन",
+"जवान"
 ],
 "urls": [
 "https://annapurnapost.com/story/512181",
+"https://gorkhapatraonline.com/news/230697",
 "https://nepalnews.com/2026/11/28/two-traffic-police-officers-suspended-for-taking-financial-benefits",
 "https://nepalpress.com/2026/11/28/785253/two-traffic-police-personnel-suspended-for-extorting-money-from-service-recipients",
 "https://onlinekhabar.com/2026/11/2067027/two-traffic-police-officers-suspended-after-video-of-them-taking-bribe-from-a-service-recipient-goes-viral"
@@ -2472,14 +2507,14 @@
 "headline": "दीर्घकालीन योजनाका आधारमा विकास र पुनःस्थापना गर्नुपर्छ : मन्त्री श्रेष्ठ",
 "last_seen": "2026-11-28",
 "terms": [
-"योजना",
-"मन्त्री",
-"पुनःस्थापना",
-"श्रेष्ठ",
 "दीर्घकालीन",
 "विकास",
+"मन्त्री",
 "गर्नुपर्छ",
-"आधार"
+"योजना",
+"आधार",
+"श्रेष्ठ",
+"पुनःस्थापना"
 ],
 "urls": [
 "https://gorkhapatraonline.com/news/230755",
@@ -2598,18 +2633,18 @@
 "terms": [
 "nepse",
 "gain",
-"market",
-"bank",
+"share",
 "non-life",
+"market",
+"despite",
 "fall",
 "insurance",
-"despite",
-"share",
-"modest",
-"jump",
-"turnover",
+"bank",
 "percent",
-"index"
+"index",
+"turnover",
+"modest",
+"jump"
 ],
 "urls": [
 "https://english.onlinekhabar.com/nepse-banking-and-non-life-insurance-gain-despite-falling-share-market.html",
@@ -2810,41 +2845,37 @@
 "2a03023dfa": {
 "by_day": {
 "2026-11-27": 7,
-"2026-11-28": 6
+"2026-11-28": 8
 },
 "first_seen": "2026-11-27",
-"headline": "PM Balen meets President Paudel after returning from India",
+"headline": "PM Balen expected to visit China by January 2027",
 "last_seen": "2026-11-28",
 "terms": [
-"pm",
-"president",
-"paudel",
 "visit",
-"india",
-"balen",
 "shah",
+"pm",
 "china",
+"india",
+"balendra",
+"balen",
+"2027",
 "january",
 "expect",
-"2027",
-"lamichhane",
-"meet",
-"call"
+"nepal",
+"nationalist",
+"realpolitik",
+"trip"
 ],
 "urls": [
-"https://english.khabarhub.com/2026/28/577387",
 "https://english.khabarhub.com/2026/28/577408",
 "https://english.nepalnews.com/s/nation/balen-expected-to-visit-china-by-january-2027",
-"https://english.nepalnews.com/s/nation/president-paudel-observes-devi-dance-cultural-celebration",
-"https://english.onlinekhabar.com/balen-briefs-paudel-india-visit-ordinance.html",
-"https://english.onlinekhabar.com/pm-balen-meets-president-paudel-after-returning-from-india.html",
-"https://kathmandupost.com/national/2026/11/27/rabi-lamichhane-meets-president-paudel",
+"https://ianslive.in/nepali-pm-balendra-shah-expected-to-visit-china-early-next-year-report--20261128212307",
 "https://kathmandupost.com/politics/2026/11/28/breaking-pm-shah-s-china-visit-in-cards-ahead-of-chinese-new-year",
 "https://kathmandupost.com/the-long-view/2026/11/27/balendra-shah-s-india-trip-from-nationalist-posturing-to-realpolitik",
 "https://openthemagazine.com/politics/diplomatic-homework",
-"https://theannapurnaexpress.com/story/69117",
-"https://theannapurnaexpress.com/story/69118",
-"https://theannapurnaexpress.com/story/69121"
+"https://peoplesreview.com.np/2026/11/28/pm-shah-to-visit-china-by-january-2027",
+"https://theannapurnaexpress.com/story/69121",
+"https://thehindu.com/news/national/ten-pillars-of-nepal-india-vision-statement-issued-during-prime-minister-balendra-shahs-visit/article71753492.ece"
 ]
 },
 "2a0a156e37": {
@@ -3574,18 +3605,18 @@
 "terms": [
 "congress",
 "nepali",
-"party",
 "election",
+"party",
 "general",
 "secretary",
-"deuba",
-"commission",
 "faction",
+"commission",
+"deuba",
 "local",
-"alleg",
 "leader",
+"alleg",
 "representativ",
-"flag"
+"approach"
 ],
 "urls": [
 "https://english.khabarhub.com/2026/28/577365",
@@ -3642,6 +3673,26 @@
 ],
 "urls": [
 "https://nepalpress.com/2026/11/26/784637/suspicion-has-grown-that-the-government-itself-does-not-want-local-elections-general-secretary-poudel"
+]
+},
+"316fb030ec": {
+"by_day": {
+"2026-11-28": 1
+},
+"first_seen": "2026-11-28",
+"headline": "रास्वपा सभापति लामिछानेद्वारा जलजले ग्यास अन्वेषणस्थलको अवलोकन",
+"last_seen": "2026-11-28",
+"terms": [
+"जलज",
+"ग्यास",
+"अन्वेषणस्थल",
+"अवलोकन",
+"सभापति",
+"लामिछाने",
+"रास्वपा"
+],
+"urls": [
+"https://gorkhapatraonline.com/news/230762"
 ]
 },
 "326f96c111": {
@@ -3883,15 +3934,15 @@
 "headline": "Peru and Ecuador Cities Submerged by Heavy Rains Linked to El Nino",
 "last_seen": "2026-11-28",
 "terms": [
-"peru",
-"heavy",
-"link",
-"ecuador",
-"nino",
-"rain",
 "citi",
 "submerg",
-"el"
+"link",
+"peru",
+"ecuador",
+"el",
+"nino",
+"heavy",
+"rain"
 ],
 "urls": [
 "https://english.ratopati.com/story/88719/el-nino-impact-floods-kill-34-in-ecuador-affect-47000"
@@ -4113,14 +4164,14 @@
 "headline": "Narayanghat-Mugling Road Section to Close Daily for Landslide Prevention Work",
 "last_seen": "2026-11-28",
 "terms": [
-"work",
-"daily",
-"prevention",
-"road",
-"narayanghat-mugl",
 "landslide",
 "close",
-"section"
+"daily",
+"work",
+"road",
+"prevention",
+"section",
+"narayanghat-mugl"
 ],
 "urls": [
 "https://english.ratopati.com/story/88731/tuinkhola-area-prepared-for-landslide-prevention-see-photos"
@@ -4780,12 +4831,12 @@
 "headline": "चुनाव नजिकिँदै गर्दा मधेसमा दलहरूको दौडधुप",
 "last_seen": "2026-11-28",
 "terms": [
+"मधेस",
+"नजिकिँदै",
+"चुनाव",
 "दल",
 "दौडधुप",
-"मधेस",
-"गर्दा",
-"चुनाव",
-"नजिकिँदै"
+"गर्दा"
 ],
 "urls": [
 "https://ratopati.com/story/608211/as-elections-approach-parties-scramble-in-madhesh"
@@ -4891,16 +4942,16 @@
 "headline": "पोखराको नगर यातायातले थाल्यो विद्युतीय बस सेवा, १६ थान मिनीबस हस्तान्तरण",
 "last_seen": "2026-11-28",
 "terms": [
-"पोखरा",
-"नगर",
+"सेवा",
 "थान",
+"मिनीबस",
+"थाल्यो",
+"पोखरा",
 "यातायात",
+"हस्तान्तरण",
 "बस",
 "विद्युतीय",
-"सेवा",
-"हस्तान्तरण",
-"मिनीबस",
-"थाल्यो"
+"नगर"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2066971/pokharas-municipal-transport-starts-electric-bus-service-hands-over-16-minibuses"
@@ -4937,14 +4988,14 @@
 "headline": "पहिरोको जोखिममा रहेका बस्ती अन्यत्र सार्ने सरकारी निर्णय, कार्यान्वयन कसरी",
 "last_seen": "2026-11-28",
 "terms": [
+"अन्यत्र",
+"सरकारी",
 "बस्ती",
 "सार्ने",
-"निर्णय",
-"अन्यत्र",
+"जोखिम",
 "कार्यान्वयन",
 "कसरी",
-"जोखिम",
-"सरकारी",
+"निर्णय",
 "पहिरो"
 ],
 "urls": [
@@ -5027,13 +5078,13 @@
 "headline": "नाइजेरियामा सशस्त्र समूहको आक्रमणमा सात जनाको मृत्यु",
 "last_seen": "2026-11-28",
 "terms": [
-"मृत्यु",
-"जना",
-"आक्रमण",
 "सात",
+"नाइजेरिया",
 "सशस्त्र",
-"समूह",
-"नाइजेरिया"
+"आक्रमण",
+"जना",
+"मृत्यु",
+"समूह"
 ],
 "urls": [
 "https://khabarhub.com/2026/28/1052595"
@@ -5194,18 +5245,18 @@
 "headline": "भारतमा ५० प्रतिशत लोकसभा सिट बढाउने डिलिमिटेसन विधेयक किन फेरि ल्याउँदै छ मोदी सरकार ?",
 "last_seen": "2026-11-28",
 "terms": [
-"प्रतिशत",
-"सिट",
-"डिलिमिटेसन",
-"किन",
-"ल्याउँदै",
 "भारत",
-"मोदी",
-"बढाउने",
-"लोकसभा",
-"फेरि",
 "सरकार",
-"विधेयक"
+"लोकसभा",
+"मोदी",
+"सिट",
+"बढाउने",
+"डिलिमिटेसन",
+"विधेयक",
+"प्रतिशत",
+"ल्याउँदै",
+"फेरि",
+"किन"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2066889/why-is-the-modi-government-again-bringing-the-delimitation-bill-to-increase-the-number-of-lok-sabha-seats-in-india-by-50-percent"
@@ -5284,14 +5335,14 @@
 "last_seen": "2026-11-28",
 "terms": [
 "आग्रह",
-"देउवा",
-"भ्रमपूर्ण",
-"नलागौं",
+"गरिरहे",
 "त्यस",
 "कांग्रेस",
-"गरिरहे",
+"भ्रमपूर्ण",
 "पक्ष",
-"गतिविधि"
+"देउवा",
+"गतिविधि",
+"नलागौं"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2066898/congress-urges-deuba-faction-is-engaging-in-misleading-activities-lets-not-get-involved-in-it"
@@ -5305,20 +5356,17 @@
 "headline": "राष्ट्रपति पौडेलसँग प्रमुख प्रतिपक्षी दलका नेता आङ्देम्बेको भेट",
 "last_seen": "2026-11-28",
 "terms": [
-"राष्ट्रपति",
-"प्रतिपक्षी",
-"प्रमुख",
-"दल",
-"भेट",
 "आङ्देम्बे",
-"पौडेल",
+"दल",
 "नेता",
-"भेटवार्ता",
-"नेताबिच"
+"प्रमुख",
+"राष्ट्रपति",
+"भेट",
+"प्रतिपक्षी",
+"पौडेल"
 ],
 "urls": [
-"https://onlinekhabar.com/2026/11/2066983/main-opposition-party-leader-angdembe-meets-with-president-poudel",
-"https://ratopati.com/story/608225/meeting-between-the-president-and-the-main-opposition-leader"
+"https://onlinekhabar.com/2026/11/2066983/main-opposition-party-leader-angdembe-meets-with-president-poudel"
 ]
 },
 "456ca50d53": {
@@ -5433,13 +5481,13 @@
 "headline": "‘हामी तयार छौँ’ अभियानका प्रतिनिधिलाई अभिमुखीकरण दिँदै कांग्रेस",
 "last_seen": "2026-11-28",
 "terms": [
-"अभिमुखीकरण",
-"छौँ",
 "अभियान",
-"प्रतिनिधि",
 "तयार",
 "कांग्रेस",
-"दिँदै"
+"दिँदै",
+"अभिमुखीकरण",
+"प्रतिनिधि",
+"छौँ"
 ],
 "urls": [
 "https://nepalpress.com/2026/11/28/785298/congress-gives-orientation-to-representatives-of-the-we-are-ready-campaign"
@@ -5779,16 +5827,16 @@
 "headline": "प्रधानमन्त्रीको भारत भ्रमणमाथि कांग्रेसको प्रश्न, सीमा मुद्दा प्राथमिकतामा नपरेको टिप्पणी",
 "last_seen": "2026-11-28",
 "terms": [
-"भ्रमण",
-"नपरे",
-"प्रश्न",
-"प्रधानमन्त्री",
-"प्राथमिकता",
 "भारत",
 "सी",
-"मुद्दा",
 "कांग्रेस",
-"टिप्पणी"
+"नपरे",
+"टिप्पणी",
+"भ्रमण",
+"प्रश्न",
+"मुद्दा",
+"प्राथमिकता",
+"प्रधानमन्त्री"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2066950/congress-questions-pms-india-visit-comments-on-border-issue-not-being-prioritized"
@@ -5820,28 +5868,31 @@
 },
 "4b8c6eea19": {
 "by_day": {
-"2026-11-28": 2
+"2026-11-28": 3
 },
 "first_seen": "2026-11-28",
-"headline": "सीमावर्ती जङ्गलबाट साढे १९ टन फर्सीको बियाँ बरामद",
+"headline": "एक करोडभन्दा बढी मूल्यको फर्सीको बियाँ बरामद",
 "last_seen": "2026-11-28",
 "terms": [
-"बरामद",
-"टन",
-"फर्सी",
-"जङ्गल",
 "बियाँ",
-"साढे",
-"सीमावर्ती",
-"क्षेत्र",
-"इलाम",
-"सी",
+"बरामद",
+"फर्सी",
+"बढी",
+"करोडभन्दा",
+"मूल्य",
 "झापा",
+"क्षेत्र",
+"साढे",
+"सी",
+"टन",
+"इलाम",
+"जङ्गल",
 "करिब"
 ],
 "urls": [
-"https://gorkhapatraonline.com/news/230760",
-"https://newsofnepal.com/2026/11/28/796509"
+"https://khabarhub.com/2026/28/1052605",
+"https://newsofnepal.com/2026/11/28/796509",
+"https://ratopati.com/story/608252/pumpkin-seeds-worth-over-rs-10-million-seized"
 ]
 },
 "4baf497b03": {
@@ -6450,16 +6501,16 @@
 "headline": "छठघाटमा वृद्ध मृत्यु घटनाका आरोपी पाँच राउन्ड गोली प्रहार गरी समातिए",
 "last_seen": "2026-11-28",
 "terms": [
+"आरोपी",
+"राउन्ड",
+"गोली",
+"घटना",
 "मृत्यु",
-"पाँच",
 "छठघाट",
 "समातिए",
-"आरोपी",
-"घटना",
-"वृद्ध",
 "प्रहार",
-"राउन्ड",
-"गोली"
+"पाँच",
+"वृद्ध"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2067042/accused-of-elderly-mans-death-in-chhatghat-arrested-after-firing-five-rounds"
@@ -6670,12 +6721,12 @@
 "headline": "Sushank Mainali’s long road back to the big screen",
 "last_seen": "2026-11-28",
 "terms": [
-"road",
-"screen",
-"long",
 "sushank",
+"back",
+"screen",
+"road",
 "mainali",
-"back"
+"long"
 ],
 "urls": [
 "https://kathmandupost.com/art-culture/2026/11/28/sushank-mainali-s-long-road-back-to-the-big-screen"
@@ -6701,6 +6752,35 @@
 ],
 "urls": [
 "https://english.onlinekhabar.com/ciaa-to-investigate-rs-200-million-fee-embezzlement-at-rrm-campus.html"
+]
+},
+"552a28ee69": {
+"by_day": {
+"2026-11-28": 2
+},
+"first_seen": "2026-11-28",
+"headline": "१०औं राष्ट्रिय खेलकुद : महिला बास्केटबलमा चार टोली फाइनलमा",
+"last_seen": "2026-11-28",
+"terms": [
+"महिला",
+"फाइनल",
+"खेलकुद",
+"10औं",
+"बास्केटबल",
+"राष्ट्रिय",
+"टोली",
+"चार",
+"पदक",
+"चौथो",
+"खेलाडी",
+"तालिका",
+"स्थान",
+"एनआरएनए"
+],
+"urls": [
+"https://khabarhub.com/2026/28/1052603",
+"https://onlinekhabar.com/2026/11/2066923/10th-national-games-four-teams-advance-to-finals-in-womens-basketball",
+"https://onlinekhabar.com/2026/11/2066992/nrna-at-the-10th-national-games-players-from-19-countries-aiming-for-fourth-place-in-the-medal-table"
 ]
 },
 "55682311b4": {
@@ -7521,23 +7601,31 @@
 },
 "5d6ee51d2f": {
 "by_day": {
-"2026-11-28": 1
+"2026-11-28": 3
 },
 "first_seen": "2026-11-28",
-"headline": "खुनुवा नाकाबाट साढे ३ लाख भारतीय रुपैयाँसहित दुई जना नियन्त्रणमा",
+"headline": "स्रोत नखुलेको चार लाख रुपैयाँसहित दुई भारतीय पक्राउ",
 "last_seen": "2026-11-28",
 "terms": [
-"जना",
-"खुनुवा",
-"नियन्त्रण",
+"भारतीय",
 "रुपैयाँसहित",
 "लाख",
+"नखुले",
+"स्रोत",
+"पक्राउ",
+"चार",
 "साढे",
 "नाका",
-"भारतीय"
+"जना",
+"नियन्त्रण",
+"खुनुवा",
+"नागरिक",
+"रकमसहित"
 ],
 "urls": [
-"https://annapurnapost.com/story/512145"
+"https://annapurnapost.com/story/512145",
+"https://gorkhapatraonline.com/news/230768",
+"https://onlinekhabar.com/2026/11/2067024/two-indians-arrested-with-rs-400000-from-unknown-source"
 ]
 },
 "5d71aabc4f": {
@@ -7548,15 +7636,15 @@
 "headline": "बैंकिङ क्षेत्रले नाफासँगै सामाजिक र वातावरणीय प्रभाव पनि हेर्नुपर्छ : उपेन्द्र पौडेल",
 "last_seen": "2026-11-28",
 "terms": [
+"वातावरणीय",
+"सामाजिक",
+"क्षेत्र",
+"प्रभाव",
+"बैंकिङ",
+"उपेन्द्र",
 "हेर्नुपर्छ",
 "नाफासँगै",
-"उपेन्द्र",
-"क्षेत्र",
-"वातावरणीय",
-"प्रभाव",
-"सामाजिक",
-"पौडेल",
-"बैंकिङ"
+"पौडेल"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2066958/banking-sector-should-consider-social-and-environmental-impact-along-with-profit-upendra-poudel"
@@ -7644,24 +7732,29 @@
 },
 "5e78c9551a": {
 "by_day": {
-"2026-11-28": 1
+"2026-11-28": 2
 },
 "first_seen": "2026-11-28",
 "headline": "विद्युतसँग सम्बन्धित दुर्घटना न्यूनीकरण गर्न सचेतनामूलक कार्यक्रम सञ्चालन गर्छौं : मन्त्री श्रेष्ठ",
 "last_seen": "2026-11-28",
 "terms": [
-"सम्बन्धित",
-"सञ्चालन",
 "मन्त्री",
-"न्यूनीकरण",
 "श्रेष्ठ",
-"सचेतनामूलक",
-"कार्यक्रम",
-"गर्छौं",
 "विद्युत",
-"दुर्घटना"
+"न्यूनीकरण",
+"कार्यक्रम",
+"सञ्चालन",
+"सम्बन्धित",
+"गर्छौं",
+"सचेतनामूलक",
+"दुर्घटना",
+"आपूर्ति",
+"अनियमितता",
+"समस्या",
+"हट्छ"
 ],
 "urls": [
+"https://gorkhapatraonline.com/news/230763",
 "https://khabarhub.com/2026/28/1052599"
 ]
 },
@@ -7757,6 +7850,34 @@
 ],
 "urls": [
 "https://english.ratopati.com/story/88245/government-committed-to-solving-problems-of-industrialists-industry-minister-sah"
+]
+},
+"6008e59329": {
+"by_day": {
+"2026-11-28": 2
+},
+"first_seen": "2026-11-28",
+"headline": "नेपाल मत्स्य समाजको नयाँ नेतृत्व चयन",
+"last_seen": "2026-11-28",
+"terms": [
+"समाज",
+"मत्स्य",
+"नेपाल",
+"चयन",
+"अध्यक्ष",
+"कार्यसमिति",
+"तिवारी",
+"nepal",
+"किशोर",
+"portal",
+"hour",
+"युगल",
+"सदस्यीय",
+"updat"
+],
+"urls": [
+"https://nepalnews.com/2026/11/28/nepal-fisheries-society-elects-new-leadership",
+"https://ratopati.com/story/608153/yugal-kishor-tiwari-elected-as-president-of-nepal-fisheries-society-11-member-new-working-committee"
 ]
 },
 "602e510967": {
@@ -8068,18 +8189,18 @@
 "headline": "नारायणीमा प्रस्तावित सिग्नेचर पुलको ठेक्का तोड्ने पूर्वाधारमन्त्रीको चेतावनी",
 "last_seen": "2026-11-28",
 "terms": [
-"नारायणी",
 "सिग्नेचर",
-"ठेक्",
 "चेतावनी",
 "पुल",
+"नारायणी",
+"ठेक्",
 "तोड्ने",
 "प्रस्तावित",
 "पूर्वाधारमन्त्री",
-"प्रतिशत",
-"मन्त्री",
+"मात्रै",
 "काम",
-"मात्रै"
+"मन्त्री",
+"प्रतिशत"
 ],
 "urls": [
 "https://clickmandu.com/2026/11/508348.html",
@@ -8145,13 +8266,13 @@
 "last_seen": "2026-11-28",
 "terms": [
 "local",
-"poll",
-"election",
-"review",
-"begin",
-"station",
 "ahead",
-"commission"
+"poll",
+"station",
+"review",
+"election",
+"commission",
+"begin"
 ],
 "urls": [
 "https://kathmandupost.com/national/2026/11/28/election-commission-begins-review-of-polling-stations-ahead-of-local-elections"
@@ -8208,18 +8329,18 @@
 "headline": "NC urges Deuba faction to halt parallel activities, warns legal action over symbol misuse",
 "last_seen": "2026-11-28",
 "terms": [
-"misuse",
-"symbol",
-"parallel",
+"faction",
+"halt",
 "urg",
+"warn",
+"symbol",
+"activiti",
 "action",
+"legal",
+"parallel",
 "nc",
 "deuba",
-"halt",
-"warn",
-"legal",
-"activiti",
-"faction"
+"misuse"
 ],
 "urls": [
 "https://theannapurnaexpress.com/story/69126"
@@ -8270,16 +8391,16 @@
 "headline": "प्रचण्डको आरोप- सरकार मुलुकका उपलब्धि र जनअधिकारमाथि प्रहार गरिरहेको छ",
 "last_seen": "2026-11-28",
 "terms": [
-"उपलब्धि",
+"सरकार",
 "मुलुक",
+"गरिरहे",
+"उपलब्धि",
 "प्रचण्ड",
 "प्रहार",
-"गरिरहे",
-"सरकार",
-"आरोप",
 "जनअधिकार",
-"जनता",
-"अधिकार"
+"आरोप",
+"अधिकार",
+"जनता"
 ],
 "urls": [
 "https://annapurnapost.com/story/512168",
@@ -8686,12 +8807,12 @@
 "terms": [
 "मृत्यु",
 "छोरा",
-"दाउरा",
 "बाबु",
+"दाउरा",
 "प्रहार",
+"बुवा",
 "कुटाइ",
-"डोटी",
-"बुवा"
+"डोटी"
 ],
 "urls": [
 "https://annapurnapost.com/story/512167",
@@ -9203,14 +9324,14 @@
 "last_seen": "2026-11-28",
 "terms": [
 "local",
-"parti",
+"madh",
 "election",
-"political",
-"province",
-"campaign",
 "intensify",
-"preparation",
-"madh"
+"parti",
+"province",
+"political",
+"campaign",
+"preparation"
 ],
 "urls": [
 "https://english.ratopati.com/story/88723/as-elections-approach-parties-scramble-in-madhesh"
@@ -9224,15 +9345,15 @@
 "headline": "Former Minister Gyawali Accuses Government of Subordinating State Organs to Self-Interest",
 "last_seen": "2026-11-28",
 "terms": [
-"government",
-"organ",
 "minister",
-"gyawali",
-"self-interest",
-"former",
-"accuse",
 "state",
-"subordinat"
+"subordinat",
+"former",
+"self-interest",
+"organ",
+"government",
+"gyawali",
+"accuse"
 ],
 "urls": [
 "https://english.ratopati.com/story/88729/efforts-are-being-made-to-make-all-organs-of-the-state-obedient-to-vested-interests-pradeep-gyawali"
@@ -9246,18 +9367,18 @@
 "headline": "कांग्रेसले सरकारलाई भन्यो- संयमलाई कमजोरी नठानियोस्",
 "last_seen": "2026-11-28",
 "terms": [
-"कांग्रेस",
 "सरकार",
-"नठानियोस्",
+"कांग्रेस",
 "भन्यो",
-"कमजोरी",
 "संयम",
-"ध्यानाकर्षण",
-"गराउने",
-"निर्णय",
-"सच्याउन",
+"कमजोरी",
+"नठानियोस्",
+"माग",
 "कार्यशैली",
-"माग"
+"गराउने",
+"सच्याउन",
+"ध्यानाकर्षण",
+"निर्णय"
 ],
 "urls": [
 "https://annapurnapost.com/story/512169",
@@ -9389,30 +9510,31 @@
 "2026-11-28": 4
 },
 "first_seen": "2026-11-28",
-"headline": "रासिद र अभिशेष समेट्दै विश्वकप छनोट प्लेअफका लागि नेपालको टोली घोषणा",
+"headline": "विश्वकप छनोट प्लेअफका लागि लामिछानेको कप्तानीमा नेपाली क्रिकेट टोलीको घोषणा",
 "last_seen": "2026-11-28",
 "terms": [
-"विश्वकप",
-"घोषणा",
 "प्लेअफ",
-"नेपाली",
+"विश्वकप",
 "टोली",
 "छनोट",
+"घोषणा",
+"नेपाली",
 "कप्तानी",
-"क्वालिफायर",
-"बाँ",
-"दिन",
+"नेपाल",
+"सन्दीप",
+"क्रिकेट",
+"लामिछाने",
 "सुरु",
-"हुन",
-"भएन",
-"रासिद"
+"दिन",
+"बाँ"
 ],
 "urls": [
 "https://annapurnapost.com/story/512179",
-"https://deshsanchar.com/2026/11/28/1257288",
 "https://nepalpress.com/2026/11/28/785299/nepali-team-announced-to-play-in-world-cup-qualifiers-playoff-under-sandeeps-captaincy",
+"https://onlinekhabar.com/2026/11/2065803/nepal-faces-playoff-test-to-reach-world-cup-qualifiers",
 "https://onlinekhabar.com/2026/11/2066933/6-days-left-for-world-cup-qualifiers-to-begin-nepali-team-not-yet-announced",
-"https://onlinekhabar.com/2026/11/2066953/nepals-15-member-squad-announced-for-world-cup-qualifiers-playoffs"
+"https://onlinekhabar.com/2026/11/2066953/nepals-15-member-squad-announced-for-world-cup-qualifiers-playoffs",
+"https://ratopati.com/story/608212/nepals-15-member-squad-announced-under-sandeeps-captaincy-for-world-cup-qualifiers"
 ]
 },
 "75f24d8a17": {
@@ -9443,14 +9565,14 @@
 "last_seen": "2026-11-28",
 "terms": [
 "पटक",
-"साफा",
-"तेस्रो",
 "सेवा",
-"अवार्ड",
-"कामना",
-"बैंक",
+"विकास",
 "लगातार",
-"विकास"
+"साफा",
+"कामना",
+"तेस्रो",
+"अवार्ड",
+"बैंक"
 ],
 "urls": [
 "https://annapurnapost.com/story/512174"
@@ -9703,13 +9825,13 @@
 "headline": "Rastriya Prajatantra Party Chairman Calls for Monarchy for Stability",
 "last_seen": "2026-11-28",
 "terms": [
-"party",
-"stability",
-"call",
 "rastriya",
+"prajatantra",
+"stability",
 "chairman",
-"monarchy",
-"prajatantra"
+"party",
+"call",
+"monarchy"
 ],
 "urls": [
 "https://english.ratopati.com/story/88730/monarchy-is-necessary-for-the-stability-of-the-country-there-is-no-sense-of-inferiority-complex-in-the-issue-rajendra-lingden"
@@ -10111,6 +10233,27 @@
 "https://nagariknews.nagariknetwork.com/social-affairs/protest-in-duhavi-pressuring-to-find-the-girl-38-87.html"
 ]
 },
+"7e81b8f54d": {
+"by_day": {
+"2026-11-28": 1
+},
+"first_seen": "2026-11-28",
+"headline": "होल्डिङ सेन्टरमा आश्रितहरूले मन्त्री रावललाई बुझाए ६ बुँदे मागपत्र",
+"last_seen": "2026-11-28",
+"terms": [
+"बुझाए",
+"आश्रित",
+"रावल",
+"मन्त्री",
+"सेन्टर",
+"होल्डिङ",
+"मागपत्र",
+"बुँदे"
+],
+"urls": [
+"https://setopati.com/social/403602"
+]
+},
 "7ea3f01ae3": {
 "by_day": {
 "2026-11-28": 3
@@ -10119,24 +10262,20 @@
 "headline": "अफगानिस्तानमा विस्फोट : '१० जना विद्यार्थीको मृत्यु, १०० भन्दा धेरै घाइते'",
 "last_seen": "2026-11-28",
 "terms": [
+"100",
+"अफगानिस्तान",
+"भन्दा",
 "मृत्यु",
 "घाइते",
-"भन्दा",
 "विस्फोट",
-"अफगानिस्तान",
-"जना",
-"100",
-"बढी",
 "विद्यार्थी",
-"सात",
-"हुँदा",
-"विद्यालय",
-"बालबालिका",
-"विद्यालयनजिकै"
+"जना",
+"विद्यालयनजिकै",
+"बढी",
+"बालबालिका"
 ],
 "urls": [
 "https://bbc.com/nepali/articles/ck0539ndgrdro",
-"https://deshsanchar.com/2026/11/28/1257256",
 "https://onlinekhabar.com/2026/11/2066975/explosion-near-school-in-afghanistan-10-children-killed-over-100-injured"
 ]
 },
@@ -10186,14 +10325,14 @@
 "headline": "प्रचण्डको आरोप : वर्तमान सरकार नागरिकका अधिकार खोस्नेतर्फ उद्यत छ",
 "last_seen": "2026-11-28",
 "terms": [
+"नागरिक",
+"सरकार",
+"अधिकार",
+"खोस्नेतर्फ",
+"प्रचण्ड",
 "उद्यत",
 "आरोप",
-"प्रचण्ड",
-"खोस्नेतर्फ",
-"वर्तमान",
-"नागरिक",
-"अधिकार",
-"सरकार"
+"वर्तमान"
 ],
 "urls": [
 "https://ujyaaloonline.com/detail/133944"
@@ -10810,23 +10949,21 @@
 "2026-11-28": 6
 },
 "first_seen": "2026-11-28",
-"headline": "भिरबाट खसेर १५ वर्षीय विद्यार्थी बेपत्ता",
+"headline": "पृथ्वीराजमार्गको भिरबाट खसेर १५ वर्षीय विद्यार्थी बेपत्ता",
 "last_seen": "2026-11-28",
 "terms": [
 "विद्यार्थी",
 "खसेर",
-"वर्षीय",
-"बेपत्ता",
 "भिर",
-"भीर",
-"आँबुखैरेनी-मुग्लिन",
-"सडकखण्ड",
+"बेपत्ता",
+"वर्षीय",
 "वेपत्ता",
-"पृथ्वीराजमार्ग"
+"सडकखण्ड",
+"आँबुखैरेनी-मुग्लिन",
+"पृथ्वीराजमार्ग",
+"भीर"
 ],
 "urls": [
-"https://gorkhapatraonline.com/news/230757",
-"https://khabarhub.com/2026/28/1052579",
 "https://nepalnews.com/2026/11/28/15-year-old-student-goes-missing-after-falling-from-cliff",
 "https://nepalpress.com/2026/11/28/785322/15-year-old-student-goes-missing-after-falling-from-cliff",
 "https://onlinekhabar.com/2026/11/2067017/a-student-has-gone-missing-after-falling-off-a-cliff-on-the-aabukhaireni-muglin-road-section",
@@ -10906,13 +11043,13 @@
 "headline": "Narayangadh-Muglin road to remain closed five hours daily for landslide mitigation",
 "last_seen": "2026-11-28",
 "terms": [
-"hour",
 "daily",
 "road",
-"five",
+"hour",
+"narayangadh-muglin",
 "remain",
 "clos",
-"narayangadh-muglin",
+"five",
 "landslide",
 "mitigation"
 ],
@@ -10929,13 +11066,13 @@
 "headline": "गृहजिल्लामै अमरेशको विरोध, कालो झण्डासहित पुत्ला दहन",
 "last_seen": "2026-11-28",
 "terms": [
-"गृहजिल्लामै",
 "विरोध",
-"पुत्ला",
 "झण्डासहित",
+"पुत्ला",
 "कालो",
-"दहन",
-"अमरेश"
+"अमरेश",
+"गृहजिल्लामै",
+"दहन"
 ],
 "urls": [
 "https://ratopati.com/story/608242/protests-against-amresh-in-his-home-district-effigy-burned-with-black-flags"
@@ -11137,15 +11274,15 @@
 "headline": "Former PM Nepal Warns Against Foreign Military Use of Nepali Land",
 "last_seen": "2026-11-28",
 "terms": [
-"pm",
 "foreign",
-"nepali",
 "warn",
 "land",
-"nepal",
 "former",
-"use",
-"military"
+"military",
+"pm",
+"nepali",
+"nepal",
+"use"
 ],
 "urls": [
 "https://english.ratopati.com/story/88716/nepali-land-should-not-be-allowed-to-become-a-military-base-against-its-neighbors-madhav-kumar-nepal"
@@ -11178,8 +11315,8 @@
 "headline": "All eyes on China",
 "last_seen": "2026-11-28",
 "terms": [
-"eye",
-"china"
+"china",
+"eye"
 ],
 "urls": [
 "https://theannapurnaexpress.com/story/69131"
@@ -11310,19 +11447,19 @@
 "last_seen": "2026-11-28",
 "terms": [
 "विवाह",
+"गुरुङ",
 "गोरखा",
 "गृहमन्त्री",
-"गुरुङ",
-"तामझाम",
-"सुधन",
-"छुः",
 "संस्कृतिअनुसार",
+"सुधन",
+"तामझाम",
+"छुः",
 "होइन",
-"छाडेर",
-"पार्टी",
+"घोषणा",
 "गते",
-"प्यालेस",
-"मंसिर"
+"मंसिर",
+"पार्टी",
+"प्यालेस"
 ],
 "urls": [
 "https://clickmandu.com/2026/11/508362.html",
@@ -11566,28 +11703,28 @@
 "headline": "१०औँ राष्ट्रिय खेलकुद प्रतियोगिता प्रधानमन्त्रीले उद्घाटन गर्ने",
 "last_seen": "2026-11-28",
 "terms": [
-"प्रधानमन्त्री",
+"उद्घाटन",
 "खेलकुद",
 "राष्ट्रिय",
-"उद्घाटन",
+"प्रधानमन्त्री",
 "दशौँ",
 "प्रतियोगिता",
-"दशौं",
 "कर्णाली",
 "शाह",
 "बालेन",
+"दशौं",
 "बनाइने",
-"थप",
 "पूर्वाधार",
-"जुम्ला"
+"थप",
+"सुर्खेत"
 ],
 "urls": [
 "https://annapurnapost.com/story/512171",
 "https://imagekhabar.com/news/564467",
+"https://nepalnews.com/2026/11/28/prime-minister-to-inaugurate-national-games",
 "https://nepalpress.com/2026/11/28/785295/prime-minister-balen-to-inaugurate-10th-national-games",
 "https://onlinekhabar.com/2026/11/2066954/prime-minister-to-inaugurate-10th-national-games-additional-infrastructure-to-be-built-in-karnali",
 "https://ratopati.com/story/608231/karnali-is-not-just-surkhet-it-is-also-jumla",
-"https://setopati.com/sports/NationalGames/403598",
 "https://ujyaaloonline.com/detail/133943"
 ]
 },
@@ -11907,15 +12044,15 @@
 "headline": "एमसीसी कम्प्याक्टको म्याद एक वर्ष थप गर्ने अधिकार अर्थ मन्त्रालयलाई प्रदान",
 "last_seen": "2026-11-28",
 "terms": [
-"थप",
-"एमसीसी",
-"वर्ष",
-"मन्त्रालय",
 "कम्प्याक्ट",
+"अधिकार",
 "प्रदान",
 "अर्थ",
-"अधिकार",
-"म्याद"
+"म्याद",
+"एमसीसी",
+"मन्त्रालय",
+"थप",
+"वर्ष"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2066964/ministry-of-finance-granted-authority-to-extend-mcc-compact-by-one-year"
@@ -12381,12 +12518,12 @@
 "headline": "विपद् प्रभावितलाई दिइने क्षतिपूर्ति रकम दोब्बर",
 "last_seen": "2026-11-28",
 "terms": [
-"प्रभावित",
-"रकम",
-"दोब्बर",
 "विपद्",
 "दिइने",
-"क्षतिपूर्ति"
+"दोब्बर",
+"प्रभावित",
+"क्षतिपूर्ति",
+"रकम"
 ],
 "urls": [
 "https://baahrakhari.com/detail/508514"
@@ -12462,6 +12599,26 @@
 "urls": [
 "https://imagekhabar.com/news/564332",
 "https://onlinekhabar.com/2026/11/2065887/democracy-cannot-be-strengthened-without-a-free-press-mp-singh"
+]
+},
+"961f4684bc": {
+"by_day": {
+"2026-11-28": 1
+},
+"first_seen": "2026-11-28",
+"headline": "चिकित्सक सङ्घका नवनिर्वाचित परिषद् सदस्यलाई प्रमाणपत्र प्रदान",
+"last_seen": "2026-11-28",
+"terms": [
+"सङ्घ",
+"प्रदान",
+"चिकित्सक",
+"प्रमाणपत्र",
+"सदस्य",
+"परिषद्",
+"नवनिर्वाचित"
+],
+"urls": [
+"https://gorkhapatraonline.com/news/230764"
 ]
 },
 "9691f54820": {
@@ -13098,20 +13255,20 @@
 "headline": "इरान–अमेरिका तनाव चर्किंदै, नाकाबन्दी तोड्ने अर्को जहाजमाथि अमेरिकी हमला",
 "last_seen": "2026-11-28",
 "terms": [
-"जहाज",
 "नाकाबन्दी",
+"जहाज",
 "अमेरि",
-"तनाव",
 "तोड्ने",
 "हमला",
-"इरान",
+"तनाव",
 "चर्किंदै",
-"इरानी",
+"इरान",
+"निष्क्रिय",
 "तोड्न",
 "खोज्ने",
-"सेना",
-"निष्क्रिय",
-"बन्दरगाह"
+"बन्दरगाह",
+"इरानी",
+"सेना"
 ],
 "urls": [
 "https://khabarhub.com/2026/28/1052589",
@@ -13352,17 +13509,16 @@
 "headline": "घोप्टेभिरको सडक खुल्यो, तुइनखोलामा दिउँसो बन्द हुने",
 "last_seen": "2026-11-28",
 "terms": [
+"सडक",
+"तुइनखोला",
 "दिउँसो",
 "घोप्टेभिर",
-"तुइनखोला",
 "बन्द",
-"सडक",
 "खुल्यो"
 ],
 "urls": [
-"https://khabarhub.com/2026/28/1052583",
-"https://nepalnews.com/2026/11/28/ghoptebhir-road-reopens-tuinkhola-to-be-closed-at-noon",
-"https://ratopati.com/story/608226/ghoptebhir-road-reopens-tuinkhola-to-be-closed-at-noon"
+"https://gorkhapatraonline.com/news/230770",
+"https://nepalnews.com/2026/11/28/ghoptebhir-road-reopens-tuinkhola-to-be-closed-at-noon"
 ]
 },
 "a315791bb2": {
@@ -13412,19 +13568,19 @@
 "last_seen": "2026-11-28",
 "terms": [
 "dahal",
-"underway",
 "communist",
-"amidst",
-"coordinator",
-"kamal",
-"admit",
-"sovereignty",
-"maneuver",
+"underway",
 "pushpa",
-"political",
-"cpn",
 "neglect",
-"national"
+"coordinator",
+"amidst",
+"kamal",
+"maneuver",
+"national",
+"political",
+"sovereignty",
+"cpn",
+"admit"
 ],
 "urls": [
 "https://english.khabarhub.com/2026/28/577390",
@@ -13581,15 +13737,40 @@
 "headline": "जुगल हिमाल : प्रकृति र अध्यात्मको संगम (तस्वीरहरू)",
 "last_seen": "2026-11-28",
 "terms": [
-"हिमाल",
+"तस्वीर",
 "जुगल",
-"संगम",
-"अध्यात्म",
 "प्रकृति",
-"तस्वीर"
+"संगम",
+"हिमाल",
+"अध्यात्म"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2066806/jugal-himal-a-confluence-of-nature-and-spirituality-photos"
+]
+},
+"a59191ca75": {
+"by_day": {
+"2026-11-28": 2
+},
+"first_seen": "2026-11-28",
+"headline": "सरकारका कामकारबाही विधिमा आधारित हुनुपर्छ : सभामुख अर्याल",
+"last_seen": "2026-11-28",
+"terms": [
+"सरकार",
+"हुनुपर्छ",
+"कामकारबाही",
+"आधारित",
+"विधि",
+"अर्याल",
+"सभामुख",
+"portal",
+"hour",
+"nepal",
+"updat"
+],
+"urls": [
+"https://khabarhub.com/2026/28/1052601",
+"https://ratopati.com/story/608248/governments-work-should-be-based-on-law-speaker-aryal"
 ]
 },
 "a5c2077e89": {
@@ -13750,20 +13931,18 @@
 "headline": "शैक्षिक भ्रमणबाट फर्कने क्रममा मर्स्याङ्दी नदीमा खसेर १५ वर्षीय बालक बेपत्ता",
 "last_seen": "2026-11-28",
 "terms": [
-"भ्रमण",
-"शैक्षिक",
+"नदी",
 "बालक",
 "बेपत्ता",
-"मर्स्याङ्दी",
+"भ्रमण",
+"फर्कने",
 "क्रम",
 "वर्षीय",
-"फर्कने",
 "खसेर",
-"नदी",
-"गए"
+"शैक्षिक",
+"मर्स्याङ्दी"
 ],
 "urls": [
-"https://baahrakhari.com/detail/508513",
 "https://ratopati.com/story/608240/15-year-old-boy-goes-missing-after-falling-into-river-while-returning-from-educational-trip",
 "https://setopati.com/social/403597"
 ]
@@ -13913,13 +14092,13 @@
 "headline": "पेरूमा हेलिकोप्टर दुर्घटना : आठ सैनिकको मृत्यु, पाइलटमात्रै जीवित",
 "last_seen": "2026-11-28",
 "terms": [
-"मृत्यु",
-"पाइलटमात्रै",
-"सैनिक",
-"जीवित",
-"आठ",
 "पेरू",
+"जीवित",
+"सैनिक",
 "हेलिकोप्टर",
+"मृत्यु",
+"आठ",
+"पाइलटमात्रै",
 "दुर्घटना"
 ],
 "urls": [
@@ -13934,14 +14113,14 @@
 "headline": "कांग्रेसद्वारा ‘लैङ्गिक समानता, अपाङ्गता तथा सामाजिक समावेशीकरण प्रतिष्ठान’ गठन",
 "last_seen": "2026-11-28",
 "terms": [
-"अपाङ्गता",
-"समानता",
-"कांग्रेस",
+"लैङ्गिक",
 "सामाजिक",
 "समावेशीकरण",
-"प्रतिष्ठान",
+"कांग्रेस",
+"समानता",
 "गठन",
-"लैङ्गिक"
+"अपाङ्गता",
+"प्रतिष्ठान"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2066917/congress-forms-gender-equality-disability-and-social-inclusion-foundation"
@@ -14264,11 +14443,11 @@
 "headline": "सभामुख अर्यालद्धारा सिद्धबाबा मन्दिरमा पूजाआजा",
 "last_seen": "2026-11-28",
 "terms": [
+"मन्दिर",
 "अर्यालद्धारा",
 "सिद्धबाबा",
 "सभामुख",
-"पूजाआजा",
-"मन्दिर"
+"पूजाआजा"
 ],
 "urls": [
 "https://gorkhapatraonline.com/news/230754"
@@ -14858,6 +15037,39 @@
 "https://nepalpress.com/2026/11/26/784724/olis-new-proposal-then-lets-hold-federal-elections-along-with-the-state-elections-in-november"
 ]
 },
+"b71ced8adf": {
+"by_day": {
+"2026-11-28": 5
+},
+"first_seen": "2026-11-28",
+"headline": "PM Balen meets President Paudel after returning from India",
+"last_seen": "2026-11-28",
+"terms": [
+"paudel",
+"president",
+"pm",
+"meet",
+"lamichhane",
+"india",
+"balen",
+"call",
+"observ",
+"devi",
+"celebration",
+"rabi",
+"return",
+"pend"
+],
+"urls": [
+"https://english.khabarhub.com/2026/28/577387",
+"https://english.nepalnews.com/s/nation/president-paudel-observes-devi-dance-cultural-celebration",
+"https://english.onlinekhabar.com/balen-briefs-paudel-india-visit-ordinance.html",
+"https://english.onlinekhabar.com/pm-balen-meets-president-paudel-after-returning-from-india.html",
+"https://kathmandupost.com/national/2026/11/27/rabi-lamichhane-meets-president-paudel",
+"https://theannapurnaexpress.com/story/69117",
+"https://theannapurnaexpress.com/story/69118"
+]
+},
 "b75533074f": {
 "by_day": {
 "2026-11-26": 1
@@ -15249,12 +15461,12 @@
 "headline": "Minister Rawal pledges to operate plans stalled for years",
 "last_seen": "2026-11-28",
 "terms": [
-"operate",
 "minister",
+"stall",
+"operate",
 "pledg",
-"plan",
 "rawal",
-"stall"
+"plan"
 ],
 "urls": [
 "https://english.nepalnews.com/s/nation/minister-rawal-pledges-to-operate-plans-stalled-for-years"
@@ -15408,13 +15620,13 @@
 "last_seen": "2026-11-28",
 "terms": [
 "work",
-"directive",
-"spe",
-"infrastructure",
-"minister",
 "shaktikhor",
 "industrial",
+"minister",
+"directive",
+"infrastructure",
 "development",
+"spe",
 "zone"
 ],
 "urls": [
@@ -15615,14 +15827,14 @@
 "headline": "भारतस्थित नेपालीका समस्या समाधान गर्न नेपाली समाज भारतको १० बुँदे माग",
 "last_seen": "2026-11-28",
 "terms": [
+"भारत",
+"माग",
 "समाधान",
+"भारतस्थित",
+"समाज",
 "समस्या",
 "बुँदे",
-"भारत",
-"भारतस्थित",
-"माग",
-"नेपाली",
-"समाज"
+"नेपाली"
 ],
 "urls": [
 "https://ratopati.com/story/608236/nepali-society-makes-10-point-demands-from-india-to-solve-the-problems-of-nepalis-in-india"
@@ -15801,50 +16013,53 @@
 "last_seen": "2026-11-28",
 "terms": [
 "cup",
-"cricket",
-"world",
 "qualifier",
-"playoff",
 "announc",
+"playoff",
+"world",
+"cricket",
 "men",
 "2026",
-"icc",
-"nepal",
-"squad",
 "15-member",
-"nepali",
-"team"
+"icc",
+"squad",
+"nepal",
+"team",
+"nepali"
 ],
 "urls": [
 "https://english.nepalnews.com/s/main-left/nepali-cricket-team-announced-for-world-cup-qualifier-playoffs",
-"https://english.ratopati.com/story/88724/nepals-15-member-squad-announced-under-sandeeps-captaincy-for-world-cup-qualifiers"
+"https://english.ratopati.com/story/88724/nepals-15-member-squad-announced-under-sandeeps-captaincy-for-world-cup-qualifiers",
+"https://english.ratopati.com/story/88735/kings-cup-national-volleyball-gandaki-remains-on-top"
 ]
 },
 "c1b217f592": {
 "by_day": {
-"2026-11-26": 2
+"2026-11-26": 2,
+"2026-11-28": 2
 },
 "first_seen": "2026-11-26",
-"headline": "किङ्स कप राष्ट्रिय भलिबलमा आयोजक र गण्डकीको लगातार दोस्रो जित",
-"last_seen": "2026-11-26",
+"headline": "किङ्स कप राष्ट्रिय भलिबल : गण्डकी शीर्षस्थानमा कायमै",
+"last_seen": "2026-11-28",
 "terms": [
-"भलिबल",
-"आयोजक",
-"किङ्स",
+"शीर्षस्थान",
 "कप",
-"जित",
-"दोस्रो",
+"किङ्स",
+"कायमै",
+"भलिबल",
 "राष्ट्रिय",
-"गण्डकी",
-"लगातार",
 "गण्ड",
+"आर्मी",
+"कोसी",
+"गण्डकी",
+"बाहिरियो",
 "फेवा",
-"पुलिस",
-"विजयी"
+"nepal",
+"portal"
 ],
 "urls": [
-"https://baahrakhari.com/detail/508385",
-"https://khabarhub.com/2026/26/1052059"
+"https://baahrakhari.com/detail/508517",
+"https://ratopati.com/story/608249/kings-cup-national-volleyball-gandaki-remains-on-top"
 ]
 },
 "c1cf4773f1": {
@@ -15882,18 +16097,14 @@
 "पक्राउ",
 "श्रीमान्",
 "हत्या",
-"कुटपिट",
 "मादक",
-"सेवन",
 "पदार्थ",
+"सेवन",
 "मृत्यु",
-"श्रीमान",
-"ज्यान",
-"गयो"
+"कुटपिट"
 ],
 "urls": [
 "https://annapurnapost.com/story/512176",
-"https://gorkhapatraonline.com/news/230761",
 "https://newsofnepal.com/2026/11/28/796491",
 "https://onlinekhabar.com/2026/11/2067030/wife-dies-after-being-beaten-husband-arrested"
 ]
@@ -15938,6 +16149,29 @@
 "urls": [
 "https://english.khabarhub.com/2026/26/577140",
 "https://english.onlinekhabar.com/indian-national-arrested-at-airport-with-nearly-5-kg-of-thai-cannabis.html"
+]
+},
+"c26c9f5a5d": {
+"by_day": {
+"2026-11-28": 1
+},
+"first_seen": "2026-11-28",
+"headline": "कांग्रेसको नियमित महाधिवेशन पक्षधर कोशी प्रदेशको दोस्रो अधिवेशन तयारी पूरा",
+"last_seen": "2026-11-28",
+"terms": [
+"अधिवेशन",
+"नियमित",
+"पूरा",
+"कांग्रेस",
+"पक्षधर",
+"दोस्रो",
+"महाधिवेशन",
+"कोशी",
+"तयारी",
+"प्रदेश"
+],
+"urls": [
+"https://deshsanchar.com/2026/11/28/1257330"
 ]
 },
 "c3752fe02a": {
@@ -16099,19 +16333,16 @@
 "headline": "झापा महिला गोल्डकपको उपाधि एपिएफलाई",
 "last_seen": "2026-11-28",
 "terms": [
-"गोल्डकप",
 "झापा",
+"गोल्डकप",
 "महिला",
-"एपिएफ",
 "उपाधि",
-"दोस्रो",
-"एक्स्ट्रिम",
+"एपिएफ",
 "एपीएफ",
 "च्याम्पियन",
 "बन्यो"
 ],
 "urls": [
-"https://deshsanchar.com/2026/11/28/1257259",
 "https://khabarhub.com/2026/28/1052592",
 "https://nepalpress.com/2026/11/28/785331/apf-wins-jhapa-womens-gold-cup-title",
 "https://ratopati.com/story/608239/apf-wins-jhapa-womens-gold-cup-title"
@@ -16141,23 +16372,28 @@
 },
 "c56cfcb497": {
 "by_day": {
-"2026-11-28": 1
+"2026-11-28": 2
 },
 "first_seen": "2026-11-28",
 "headline": "भिक्टोरियामा १२ वर्षपछि लेबरको सत्ता गुम्यो, ३६ वर्षीया जेस विल्सन नयाँ प्रिमियर",
 "last_seen": "2026-11-28",
 "terms": [
-"सत्ता",
 "भिक्टोरिया",
 "लेबर",
-"जेस",
-"गुम्यो",
-"विल्सन",
 "वर्षपछि",
 "वर्षीया",
-"प्रिमियर"
+"सत्ता",
+"प्रिमियर",
+"गुम्यो",
+"विल्सन",
+"जेस",
+"जित",
+"कन्जरभेटिभ",
+"निर्वाचन",
+"सम्भावना"
 ],
 "urls": [
+"https://deshsanchar.com/2026/11/28/1257255",
 "https://onlinekhabar.com/2026/11/2066909/labor-loses-power-in-victoria-after-12-years-36-year-old-jess-wilson-becomes-new-premier"
 ]
 },
@@ -16193,13 +16429,13 @@
 "headline": "कराँचीमा ६ तले भवन भत्किँदा मृत्यु हुनेको सङ्ख्या १२ पुग्यो",
 "last_seen": "2026-11-28",
 "terms": [
-"मृत्यु",
-"तले",
-"पुग्यो",
 "कराँची",
 "भवन",
-"सङ्ख्या",
-"भत्किँदा"
+"तले",
+"मृत्यु",
+"पुग्यो",
+"भत्किँदा",
+"सङ्ख्या"
 ],
 "urls": [
 "https://ratopati.com/story/608238/death-toll-rises-to-12-in-karachi-building-collapse"
@@ -16288,20 +16524,20 @@
 "headline": "खसीको मासु भन्दै बाख्रीको मासु बेच्ने ८ जना पक्राउ, ५६७ किलो मासु बरामद",
 "last_seen": "2026-11-28",
 "terms": [
-"पक्राउ",
 "जना",
-"खसी",
 "मासु",
+"पक्राउ",
+"खसी",
 "बाख्री",
 "बेच्ने",
-"बरामद",
 "567",
+"बरामद",
 "किलो",
+"खोज्ने",
 "टुकुचा",
 "बिक्री",
-"खोज्ने",
-"बेचे",
-"बाख्रा"
+"बाख्रा",
+"आरोप"
 ],
 "urls": [
 "https://clickmandu.com/2026/11/508356.html",
@@ -16416,13 +16652,13 @@
 "headline": "स्थानीय तहबीच अनुभव आदानप्रदान र सहकार्य आवश्यक छ : मुख्यमन्त्री आचार्य",
 "last_seen": "2026-11-28",
 "terms": [
-"स्थानीय",
-"आदानप्रदान",
-"तहबीच",
 "अनुभव",
-"आचार्य",
+"आदानप्रदान",
+"स्थानीय",
+"तहबीच",
 "मुख्यमन्त्री",
 "आवश्यक",
+"आचार्य",
 "सहकार्य"
 ],
 "urls": [
@@ -16571,13 +16807,13 @@
 "headline": "Government’s activities be based on the rule of law: Speaker Aryal",
 "last_seen": "2026-11-28",
 "terms": [
-"government",
-"rule",
-"aryal",
-"bas",
+"law",
 "speaker",
 "activiti",
-"law"
+"government",
+"aryal",
+"rule",
+"bas"
 ],
 "urls": [
 "https://english.nepalnews.com/s/nation/governments-activities-be-based-on-the-rule-of-law-speaker-aryal"
@@ -16877,16 +17113,16 @@
 "headline": "शिखर इन्स्योरेन्सलाई लगातार दोस्रो वर्ष ‘साफा सर्टिफिकेट अफ मेरिट’ प्रदान",
 "last_seen": "2026-11-28",
 "terms": [
+"प्रदान",
+"इन्स्योरेन्स",
+"लगातार",
 "अफ",
-"साफा",
 "दोस्रो",
 "मेरिट",
 "सर्टिफिकेट",
-"इन्स्योरेन्स",
-"वर्ष",
-"लगातार",
 "शिखर",
-"प्रदान"
+"वर्ष",
+"साफा"
 ],
 "urls": [
 "https://annapurnapost.com/story/512172"
@@ -18150,20 +18386,20 @@
 "headline": "आजका समाचार : कर्णालीलाई ध्यान दिने रास्वपा सभापतिको भनाइ, गृहमन्त्रीको बिहे फिक्स, कांग्रेसकै नाम प्रयोग गर्ने देउवा समूहको अडान, सुकुम्बासीको बिजोग र प्लेअफका लागि नेपाली टोली घोषणा",
 "last_seen": "2026-11-28",
 "terms": [
+"सभापति",
 "कर्णाली",
 "रास्वपा",
-"सभापति",
-"नदिए",
+"विकास",
 "रहनेछ",
+"नदिए",
+"भोट",
 "प्राथमिकता",
 "लामिछाने",
-"भोट",
-"विकास",
-"देउवा",
-"समाचार",
-"भनाइ",
-"बिहे",
-"सुकुम्बासी"
+"प्रयोग",
+"टोली",
+"प्लेअफ",
+"गृहमन्त्री",
+"अडान"
 ],
 "urls": [
 "https://khabarhub.com/2026/28/1052570",
@@ -18265,12 +18501,12 @@
 "headline": "‘सरकारबाटै संक्रमणकालीन न्याय अलपत्र पार्ने जोखिम बढ्यो’",
 "last_seen": "2026-11-28",
 "terms": [
-"संक्रमणकालीन",
+"न्याय",
+"अलपत्र",
 "पार्ने",
 "सरकारबाटै",
-"अलपत्र",
-"न्याय",
 "जोखिम",
+"संक्रमणकालीन",
 "बढ्यो"
 ],
 "urls": [
@@ -18328,15 +18564,15 @@
 "last_seen": "2026-11-28",
 "terms": [
 "janakpurdham-ayodhya",
-"service",
 "rail",
+"service",
 "commercial",
-"begin",
 "operation",
-"400",
-"launch",
+"begin",
 "passenger",
+"400",
 "buy",
+"launch",
 "ticket"
 ],
 "urls": [
@@ -18563,15 +18799,15 @@
 "headline": "कारबाही गर्न चुनौती दिँदै जितजंग बस्नेतले भने- लास र दासको पार्टी होइनौं",
 "last_seen": "2026-11-28",
 "terms": [
+"जितजंग",
+"लास",
+"कारबाही",
 "चुनौती",
 "बस्नेत",
+"होइनौं",
 "पार्टी",
 "दास",
-"लास",
-"जितजंग",
-"होइनौं",
-"दिँदै",
-"कारबाही"
+"दिँदै"
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2066981/challenging-action-jitjung-basnet-said-we-are-not-a-party-of-corpses-and-slaves"
@@ -18646,18 +18882,18 @@
 "headline": "पार्टीको नाम, झण्डा र चुनावी चिन्हको दुरुपयोग नरोके देउवा समूहलाई कारबाही गर्ने कांग्रेसको चेतावनी (भिडिओ)",
 "last_seen": "2026-11-28",
 "terms": [
-"पार्टी",
-"चेतावनी",
-"चिन्ह",
-"दुरुपयोग",
 "नाम",
+"दुरुपयोग",
+"चिन्ह",
 "कारबाही",
-"देउवा",
-"झण्डा",
-"नरोके",
-"भिडिओ",
+"चेतावनी",
+"पार्टी",
 "चुनावी",
+"झण्डा",
+"भिडिओ",
 "कांग्रेस",
+"नरोके",
+"देउवा",
 "समूह",
 "चुनाव"
 ],
@@ -18674,11 +18910,11 @@
 "headline": "राष्ट्रपतिद्वारा देवीनाच अवलोकन",
 "last_seen": "2026-11-28",
 "terms": [
-"देवीनाच",
-"अवलोकन",
 "राष्ट्रपति",
-"वर्षे",
+"अवलोकन",
+"देवीनाच",
 "श्वेतकाली",
+"वर्षे",
 "नरदेवी",
 "पौडेल"
 ],
@@ -18722,17 +18958,17 @@
 "minister",
 "energy",
 "shrestha",
-"variou",
 "inspect",
+"variou",
 "project",
-"right",
-"work",
 "local",
+"work",
+"right",
+"people",
 "protection",
 "pledg",
-"people",
 "development",
-"government"
+"fall"
 ],
 "urls": [
 "https://english.nepalnews.com/s/nation/post-disaster-recovery-falls-under-governments-priorities-minister-shrestha",
@@ -18790,20 +19026,20 @@
 "headline": "Nepal condoles death of citizen killed in Houthi attack on Saudi oil refinery , urges restraint",
 "last_seen": "2026-11-28",
 "terms": [
-"saudi",
-"attack",
 "citizen",
-"nepal",
 "death",
+"saudi",
+"nepal",
+"attack",
 "condol",
-"oil",
-"urg",
-"houthi",
-"refinery",
-"kill",
 "restraint",
-"confirm",
-"arabia"
+"kill",
+"urg",
+"refinery",
+"houthi",
+"oil",
+"escalat",
+"confirm"
 ],
 "urls": [
 "https://austinglobe.com/news/279463143/nepal-condoles-death-of-citizen-killed-in-houthi-attack-on-saudi-oil-refinery-urges-restraint",
@@ -18817,6 +19053,31 @@
 "https://southeastasiapost.com/news/279463143/nepal-condoles-death-of-citizen-killed-in-houthi-attack-on-saudi-oil-refinery-urges-restraint",
 "https://timesofoman.com/article/179636-nepal-condoles-death-of-citizen-killed-in-houthi-attack-on-saudi-oil-refinery-urges-restraint",
 "https://vietnamtribune.com/news/279463143/nepal-condoles-death-of-citizen-killed-in-houthi-attack-on-saudi-oil-refinery-urges-restraint"
+]
+},
+"e5614003b4": {
+"by_day": {
+"2026-11-28": 1
+},
+"first_seen": "2026-11-28",
+"headline": "मन्त्री श्रेष्ठद्वारा म्याग्दी र पर्वतका बाढी प्रभावित क्षेत्रको निरीक्षण",
+"last_seen": "2026-11-28",
+"terms": [
+"निरीक्षण",
+"क्षेत्र",
+"मन्त्री",
+"प्रभावित",
+"बाढी",
+"म्याग्दी",
+"श्रेष्ठ",
+"पर्वत",
+"portal",
+"hour",
+"updat",
+"nepal"
+],
+"urls": [
+"https://ratopati.com/story/608253/minister-shrestha-inspects-flood-affected-areas-of-myagdi-and-parbat"
 ]
 },
 "e59e29e559": {
@@ -18908,17 +19169,16 @@
 "headline": "वर्षौँदेखि अवरुद्ध योजना सञ्चालनमा ल्याउने मन्त्री रावलको प्रतिबद्धता",
 "last_seen": "2026-11-28",
 "terms": [
-"योजना",
-"अवरुद्ध",
-"सञ्चालन",
-"ल्याउने",
-"मन्त्री",
+"वर्षौँ",
 "रावल",
+"अवरुद्ध",
+"मन्त्री",
+"सञ्चालन",
+"योजना",
 "प्रतिबद्धता",
-"वर्षौँ"
+"ल्याउने"
 ],
 "urls": [
-"https://gorkhapatraonline.com/news/230759",
 "https://ratopati.com/story/608229/minister-rawals-commitment-to-operationalize-projects-that-have-been-stalled-for-years"
 ]
 },
@@ -19093,25 +19353,35 @@
 },
 "e8b45b3182": {
 "by_day": {
-"2026-11-28": 2
+"2026-11-28": 7
 },
 "first_seen": "2026-11-28",
-"headline": "दशौँ राष्ट्रिय खेलकुदमा लुम्बिनीका माधव सुवेदीलाई स्वर्ण पदक",
+"headline": "शारीरिक सुगठनमा गण्डकीलाई चार स्वर्ण, आर्मी दोस्रो",
 "last_seen": "2026-11-28",
 "terms": [
-"लुम्बिनी",
-"दशौँ",
+"शारीरिक",
 "स्वर्ण",
-"सुवेदी",
-"माधव",
-"राष्ट्रिय",
-"खेलकुदः",
+"सुगठन",
+"चार",
+"गण्डकी",
 "खेलकुद",
-"पदक"
+"राष्ट्रिय",
+"आर्मी",
+"दशौँ",
+"दसौँ",
+"तीन",
+"पहिलो",
+"स्वर्णसहित",
+"गण्ड"
 ],
 "urls": [
-"https://deshsanchar.com/2026/11/28/1257290",
-"https://nepalpress.com/2026/11/28/785318/lumbinis-madhav-subedi-wins-gold-medal-at-10th-national-games"
+"https://baahrakhari.com/detail/508515",
+"https://deshsanchar.com/2026/11/28/1257327",
+"https://gorkhapatraonline.com/news/230710",
+"https://khabarhub.com/2026/28/1052586",
+"https://nepalpress.com/2026/11/28/785318/lumbinis-madhav-subedi-wins-gold-medal-at-10th-national-games",
+"https://onlinekhabar.com/2026/11/2066998/gandaki-ranks-first-with-four-gold-medals-in-bodybuilding",
+"https://ratopati.com/story/608241/gandaki-wins-four-gold-medals-in-bodybuilding-army-second"
 ]
 },
 "e90a907ef4": {
@@ -19318,27 +19588,29 @@
 },
 "eb1e4f59d8": {
 "by_day": {
-"2026-11-28": 2
+"2026-11-28": 3
 },
 "first_seen": "2026-11-28",
-"headline": "झारफुकको बहानामा किशोरीमाथि अभद्र व्यवहार गरेको आरोपमा झाँक्री पक्राउ",
+"headline": "झारफुकको भिडियो भाइरल भएपछि जुम्लाका झाँक्री पक्राउ (भिडिओ)",
 "last_seen": "2026-11-28",
 "terms": [
+"झारफुक",
 "पक्राउ",
 "झाँक्री",
-"झारफुक",
+"भाइरल",
+"किशोरी",
 "अभद्र",
 "बहाना",
 "आरोप",
-"किशोरी",
 "व्यवहार",
-"भिडियो",
-"जुम्ला",
 "भिडिओ",
-"भाइरल",
-"भएपछि"
+"जुम्ला",
+"भएपछि",
+"भिडियो",
+"नि"
 ],
 "urls": [
+"https://nepalnews.com/2026/11/28/man-arrested-for-claiming-to-cure-viral-infection-by-blowing-on-herbs",
 "https://nepalpress.com/2026/11/28/785259/jumlas-jhankri-arrested-after-video-of-jharphuk-goes-viral",
 "https://onlinekhabar.com/2026/11/2066882/jhakri-arrested-for-allegedly-abusing-a-teenager-under-the-pretext-of-having-sex"
 ]
@@ -19398,6 +19670,31 @@
 "urls": [
 "https://english.onlinekhabar.com/sc-ani-choying-drolma-appointment.html",
 "https://kathmandupost.com/national/2026/11/24/ani-choying-dolma-s-appointment-to-lumbini-trust-challenged-in-court"
+]
+},
+"ec71b46b1c": {
+"by_day": {
+"2026-11-28": 3
+},
+"first_seen": "2026-11-28",
+"headline": "After the flood , Nepal feared a visitor drought . Turns out the pull of the mountains is stronger than the fear of their fury",
+"last_seen": "2026-11-28",
+"terms": [
+"visitor",
+"pull",
+"flood",
+"fear",
+"mountain",
+"stronger",
+"fury",
+"turn",
+"nepal",
+"drought"
+],
+"urls": [
+"https://kesq.com/entertainment/cnn-style/2026/11/27/after-the-flood-nepal-feared-a-visitor-drought-turns-out-the-pull-of-the-mountains-is-stronger-than-the-fear-of-their-fury",
+"https://keyt.com/lifestyle/entertainment/cnn-style/2026/11/27/after-the-flood-nepal-feared-a-visitor-drought-turns-out-the-pull-of-the-mountains-is-stronger-than-the-fear-of-their-fury",
+"https://krdo.com/entertainment/cnn-style/2026/11/27/after-the-flood-nepal-feared-a-visitor-drought-turns-out-the-pull-of-the-mountains-is-stronger-than-the-fear-of-their-fury"
 ]
 },
 "ed24112179": {
@@ -19495,6 +19792,27 @@
 ],
 "urls": [
 "https://onlinekhabar.com/2026/11/2066778/parameshwara-sahs-candidacy-for-lahan-mayor-announced"
+]
+},
+"ef053cdb54": {
+"by_day": {
+"2026-11-28": 1
+},
+"first_seen": "2026-11-28",
+"headline": "प्रहरीलाई छलेर भागेको कारबाट २३७ किलो गाँजा बरामद",
+"last_seen": "2026-11-28",
+"terms": [
+"छलेर",
+"गाँजा",
+"बरामद",
+"किलो",
+"भागे",
+"237",
+"प्रहरी",
+"कार"
+],
+"urls": [
+"https://annapurnapost.com/story/512183"
 ]
 },
 "ef0a993d12": {
@@ -19732,24 +20050,21 @@
 "2026-11-28": 2
 },
 "first_seen": "2026-11-28",
-"headline": "म्यान्मामा विवाह समारोह भइरहेको घरमा सैन्य हवाई आक्रमण, १७ जनाको मृत्यु भएको आशङ्का",
+"headline": "म्यानमारमा सैन्य हवाई आक्रमण : विवाह समारोह र विद्यालयमा दर्जनौँको मृत्यु",
 "last_seen": "2026-11-28",
 "terms": [
-"मृत्यु",
-"विवाह",
-"म्यान्मा",
-"जना",
-"हवाई",
-"आक्रमण",
-"घर",
-"भइरहे",
-"सैन्य",
 "समारोह",
-"आशङ्"
+"विवाह",
+"आक्रमण",
+"हवाई",
+"मृत्यु",
+"म्यानमार",
+"विद्यालय",
+"सैन्य",
+"दर्जनौँ"
 ],
 "urls": [
-"https://deshsanchar.com/2026/11/28/1257274",
-"https://khabarhub.com/2026/28/1052582"
+"https://annapurnapost.com/story/512185"
 ]
 },
 "f229c153a6": {
@@ -19831,18 +20146,18 @@
 "headline": "गौतमबुद्ध रंगशाला: फ्लडलाइट र प्यारापिट थप्न तीन महिनाभित्र लागत पेस गर्न मन्त्री लम्सालको निर्देशन",
 "last_seen": "2026-11-28",
 "terms": [
-"मन्त्री",
 "गौतमबुद्ध",
 "निर्देशन",
-"प्यारापिट",
-"लागत",
+"मन्त्री",
 "फ्लडलाइट",
+"लागत",
 "रंगशाला",
+"प्यारापिट",
 "लम्साल",
-"पारेर",
-"पठाउन",
 "तयार",
+"पारेर",
 "क्रिकेट",
+"पठाउन",
 "थप्न",
 "पेस"
 ],
@@ -19946,26 +20261,24 @@
 "2026-11-28": 3
 },
 "first_seen": "2026-11-28",
-"headline": "देशको स्थायित्वका लागि राजसंस्था आवश्यक, मुद्दामा हीनताबोध छैन : राजेन्द्र लिङ्देन",
+"headline": "राजसंस्था देशको स्थायित्वका लागि आवश्यक छः राजेन्द्र लिङ्देन",
 "last_seen": "2026-11-28",
 "terms": [
-"लिङ्देन",
-"देश",
+"आवश्यक",
 "राजेन्द्र",
+"लिङ्देन",
 "राजसंस्था",
 "स्थायित्व",
-"आवश्यक",
+"देश",
 "छः",
-"मुद्दा",
 "हीनताबोध",
-"जान",
-"समझदारी",
-"द्वन्द्व",
-"नदिन",
-"गर्नैपर्छः"
+"portal",
+"hour",
+"मुद्दा",
+"nepal",
+"updat"
 ],
 "urls": [
-"https://deshsanchar.com/2026/11/28/1257307",
 "https://imagekhabar.com/news/564448",
 "https://ratopati.com/story/608219/monarchy-is-necessary-for-the-stability-of-the-country-there-is-no-sense-of-inferiority-complex-in-the-issue-rajendra-lingden"
 ]
@@ -19978,13 +20291,13 @@
 "headline": "Knowledge sharing essential for effective governance: CM Acharya",
 "last_seen": "2026-11-28",
 "terms": [
-"essential",
+"governance",
 "effective",
 "knowledge",
-"acharya",
-"governance",
+"cm",
 "shar",
-"cm"
+"essential",
+"acharya"
 ],
 "urls": [
 "https://english.nepalnews.com/s/nation/knowledge-sharing-essential-for-effective-governance-cm-acharya"
@@ -20292,16 +20605,16 @@
 "headline": "Oli wants some chief ministers to go. Provincial partner against removal ‘so close to elections’",
 "last_seen": "2026-11-28",
 "terms": [
-"chief",
-"minister",
+"close",
 "election",
+"minister",
+"provincial",
+"oli",
 "go",
+"chief",
 "want",
 "removal",
-"partner",
-"close",
-"provincial",
-"oli"
+"partner"
 ],
 "urls": [
 "https://kathmandupost.com/national/2026/11/28/oli-wants-some-chief-ministers-to-go-provincial-partner-against-removal-so-close-to-elections"
@@ -20344,16 +20657,16 @@
 "headline": "Govt aims to prepare Gautam Buddha Cricket Stadium for NPL",
 "last_seen": "2026-11-28",
 "terms": [
-"npl",
-"buddha",
-"stadium",
 "gautam",
 "aim",
+"buddha",
+"npl",
+"stadium",
 "cricket",
 "government",
 "ready",
-"govt",
-"prepare"
+"prepare",
+"govt"
 ],
 "urls": [
 "https://english.khabarhub.com/2026/28/577396",
@@ -20575,17 +20888,17 @@
 "government",
 "nc",
 "livelihood",
-"concern",
 "urg",
-"economic",
 "address",
-"bring",
-"constitutional",
-"attention",
+"concern",
+"economic",
+"back",
 "track",
+"decid",
 "main",
-"draw",
-"decid"
+"attention",
+"bring",
+"draw"
 ],
 "urls": [
 "https://english.nepalnews.com/s/politics/nc-urges-government-to-address-economic-and-livelihood-concerns",
@@ -20638,33 +20951,35 @@
 },
 "fc3b486442": {
 "by_day": {
-"2026-11-28": 5
+"2026-11-28": 7
 },
 "first_seen": "2026-11-28",
 "headline": "बीपी प्रतिष्ठानमा बिरामी बेच्ने गिरोहविरुद्ध एक–दुई दिनमै अपरेसन हुन्छ: गृहमन्त्री गुरुङ",
 "last_seen": "2026-11-28",
 "terms": [
 "गृहमन्त्री",
+"गुरुङ",
 "प्रतिष्ठान",
 "बिरामी",
 "बिपी",
-"गुरुङ",
-"बेच्ने",
-"बेचबिखन",
-"मानव",
-"मुद्दा",
-"चेतावनी",
 "धरानस्थित",
 "अनुगमन",
-"अनाधिकृत",
+"बेच्ने",
+"बेचबिखन",
+"अस्पताल",
+"मुद्दा",
+"चेतावनी",
+"मानव",
 "गतिविधी"
 ],
 "urls": [
 "https://clickmandu.com/2026/11/508345.html",
+"https://deshsanchar.com/2026/11/28/1257328",
 "https://mirmireonline.com/2026/11/28/320916",
 "https://nepalnews.com/2026/11/28/home-minister-warns-of-human-trafficking-charges-against-those-who-send-patients-to-other-hospitals-and-sell-them",
 "https://nepalpress.com/2026/11/28/785226/operation-against-gang-selling-patients-at-bp-hospital-to-be-carried-out-in-a-day-or-two-home-minister-gurung",
-"https://onlinekhabar.com/2026/11/2067033/home-minister-warns-we-will-charge-those-who-buy-and-sell-patients-with-human-trafficking"
+"https://onlinekhabar.com/2026/11/2067033/home-minister-warns-we-will-charge-those-who-buy-and-sell-patients-with-human-trafficking",
+"https://ratopati.com/story/608162/home-minister-gurung-inspects-bp-plant-in-dharan"
 ]
 },
 "fc61a2a461": {
@@ -20751,6 +21066,35 @@
 "https://mirmireonline.com/2026/11/26/320709"
 ]
 },
+"fd51995eda": {
+"by_day": {
+"2026-11-28": 2
+},
+"first_seen": "2026-11-28",
+"headline": "UAE Business : UAE aviation sector advances with major investments , network expansion",
+"last_seen": "2026-11-28",
+"terms": [
+"aviation",
+"uae",
+"sector",
+"expansion",
+"investment",
+"network",
+"advanc",
+"business",
+"major",
+"global",
+"rout",
+"strengthen",
+"airport",
+"soar"
+],
+"urls": [
+"https://gdnonline.com:443/Details/1414230",
+"https://gdnonline.com:443/Details/1414230/UAE-aviation-sector-advances-with-major-investments,-network-expansion",
+"https://gulfnews.com/business/aviation/uae-aviation-sector-expands-global-reach-with-airport-upgrades-and-new-routes-1.500763841"
+]
+},
 "fd57654a6f": {
 "by_day": {
 "2026-11-28": 1
@@ -20772,6 +21116,27 @@
 ],
 "urls": [
 "https://ratopati.com/story/608216/ignoring-the-letter-from-the-prime-ministers-office-and-the-ministry-tribhuvan-university-and-dahal-submitted-additional-applications"
+]
+},
+"fd60b3b1c5": {
+"by_day": {
+"2026-11-28": 1
+},
+"first_seen": "2026-11-28",
+"headline": "परिसीमनपछि भारतको लोकसभा सिट संख्या ८१६ पुग्ने प्रस्ताव",
+"last_seen": "2026-11-28",
+"terms": [
+"भारत",
+"लोकसभा",
+"सिट",
+"प्रस्ताव",
+"परिसीमनपछि",
+"816",
+"संख्या",
+"पुग्ने"
+],
+"urls": [
+"https://annapurnapost.com/story/512184"
 ]
 },
 "fd9e6137bf": {
@@ -20809,20 +21174,20 @@
 "headline": "Home Minister Gurung inspects health services at BP Koirala Institute",
 "last_seen": "2026-11-28",
 "terms": [
-"minister",
 "home",
+"minister",
 "gurung",
 "inspect",
+"gorkha",
 "hold",
 "traditional",
-"sudan",
 "wedd",
-"gorkha",
-"koirala",
+"sudan",
+"institute",
 "servic",
 "bp",
 "health",
-"institute"
+"koirala"
 ],
 "urls": [
 "https://english.khabarhub.com/2026/28/577374",

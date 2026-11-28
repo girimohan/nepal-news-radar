@@ -1,0 +1,618 @@
+{
+ "month": 11,
+ "day": 29,
+ "label": "29 November",
+ "computed_at": "2026-11-28T21:00:00+00:00",
+ "years_checked": [
+  1920,
+  2025
+ ],
+ "items": [
+  {
+   "year": 2025,
+   "title": "",
+   "sentence": "एनपीएलमा आज दुई खेल : पोखरा र लुम्बिनी, सुदूरपश्चिम र जनकपुर भिड्दै",
+   "kind": "top_story",
+   "listed": false,
+   "links": 6,
+   "score": 1.946,
+   "outlets": [
+    "Clickmandu",
+    "Imagekhabar",
+    "Khabarhub",
+    "Nepal News",
+    "News of Nepal",
+    "Onlinekhabar"
+   ],
+   "article_count": 16,
+   "news": {
+    "title": "एनपीएलमा आज दुई खेल : पोखरा र लुम्बिनी, सुदूरपश्चिम र जनकपुर भिड्दै",
+    "url": "https://khabarhub.com/2025/29/889179/",
+    "outlet": "Khabarhub",
+    "date": "2025-11-29",
+    "kind": "top_story"
+   }
+  },
+  {
+   "year": 2024,
+   "title": "",
+   "sentence": "रामेछापमा गाडी दुर्घटना हुँदा ५ जनाको मृत्यु",
+   "kind": "top_story",
+   "listed": false,
+   "links": 5,
+   "score": 1.792,
+   "outlets": [
+    "Clickmandu",
+    "Imagekhabar",
+    "Khabarhub",
+    "News of Nepal",
+    "Onlinekhabar"
+   ],
+   "article_count": 12,
+   "news": {
+    "title": "रामेछापमा गाडी दुर्घटना हुँदा ५ जनाको मृत्यु",
+    "url": "https://www.imagekhabar.com/news/488404/",
+    "outlet": "Imagekhabar",
+    "date": "2024-11-29",
+    "kind": "top_story"
+   }
+  },
+  {
+   "year": 2023,
+   "title": "Recognition of same-sex unions in Nepal",
+   "sentence": "A village authority in Gandaki Province, Nepal, registers the nation's first same-sex marriage.",
+   "kind": "event",
+   "listed": true,
+   "lead": true,
+   "source": "current_events",
+   "links": 0,
+   "score": 1.4,
+   "also": [
+    {
+     "title": "LGBTQ rights in Nepal",
+     "sentence": "Still, on November 29, 2023 Nepal became the second Asian country (besides Taiwan) to register a same-sex marriage.",
+     "kind": "event"
+    },
+    {
+     "title": "Same-sex marriage in Nepal",
+     "sentence": "However, the couple was issued a \"temporary\" marriage license in their home Lamjung District on 29 November 2023.",
+     "kind": "event"
+    }
+   ],
+   "news": {
+    "title": "LGBTQ couple in Nepal becomes the 1st to receive official same-sex marriage status",
+    "url": "https://www.nbcnews.com/nbc-out/out-news/lgbtq-couple-nepal-becomes-1st-receive-official-sex-marriage-status-rcna127157",
+    "outlet": "NBC News",
+    "date": "2023-11-29",
+    "kind": "cited"
+   },
+   "url": "https://en.wikipedia.org/wiki/Recognition_of_same-sex_unions_in_Nepal"
+  },
+  {
+   "year": 2022,
+   "title": "",
+   "sentence": "कपिलवस्तुमा ३७ हजार बढी मत बदर",
+   "kind": "top_story",
+   "listed": false,
+   "links": 5,
+   "score": 1.792,
+   "outlets": [
+    "Clickmandu",
+    "Imagekhabar",
+    "Khabarhub",
+    "News of Nepal",
+    "Onlinekhabar"
+   ],
+   "article_count": 7,
+   "news": {
+    "title": "कपिलवस्तुमा ३७ हजार बढी मत बदर",
+    "url": "https://newsofnepal.com/2022/11/29/539905/",
+    "outlet": "News of Nepal",
+    "date": "2022-11-29",
+    "kind": "top_story"
+   }
+  },
+  {
+   "year": 2021,
+   "title": "Communist Party of Nepal (Unified Marxist–Leninist)",
+   "sentence": "The 10th National Convention of the party was held in Chitwan between 26 and 29 November 2021 with K.",
+   "kind": "event",
+   "listed": false,
+   "description": "Political party in Nepal",
+   "lead": false,
+   "links": 0,
+   "score": 0.4,
+   "also": [],
+   "news": {
+    "title": "Tourism flourishing in National Park",
+    "url": "https://english.nepalnews.com/s/travel-tourism/tourism-flourishing-in-national-park/",
+    "outlet": "Nepal News English",
+    "date": "2021-11-29",
+    "kind": "archive"
+   },
+   "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Nepal_(Unified_Marxist–Leninist)"
+  },
+  {
+   "year": 2020,
+   "title": "",
+   "sentence": "उद्योग वाणिज्य महासंघको वरिष्ठ उपाध्यक्षमा चन्द्र ढकाल विजयी",
+   "kind": "top_story",
+   "listed": false,
+   "links": 5,
+   "score": 1.792,
+   "outlets": [
+    "Clickmandu",
+    "Imagekhabar",
+    "Khabarhub",
+    "News of Nepal",
+    "Onlinekhabar"
+   ],
+   "article_count": 16,
+   "news": {
+    "title": "उद्योग वाणिज्य महासंघको वरिष्ठ उपाध्यक्षमा चन्द्र ढकाल विजयी",
+    "url": "https://www.onlinekhabar.com/2020/11/912160/%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2-%e0%a4%89%e0%a4%a6%e0%a5%8d%e0%a4%af%e0%a5%8b%e0%a4%97-%e0%a4%b5%e0%a4%be%e0%a4%a3%e0%a4%bf%e0%a4%9c%e0%a5%8d%e0%a4%af-%e0%a4%ae%e0%a4%b9%e0%a4%be",
+    "outlet": "Onlinekhabar",
+    "date": "2020-11-28",
+    "kind": "top_story"
+   }
+  },
+  {
+   "year": 2019,
+   "title": "",
+   "sentence": "साग पुरुष भलिबल–आज नेपाल भारतसँग खेल्दै",
+   "kind": "top_story",
+   "listed": false,
+   "links": 4,
+   "score": 1.609,
+   "outlets": [
+    "Imagekhabar",
+    "Khabarhub",
+    "News of Nepal",
+    "Onlinekhabar"
+   ],
+   "article_count": 11,
+   "news": {
+    "title": "साग पुरुष भलिबल–आज नेपाल भारतसँग खेल्दै",
+    "url": "https://khabarhub.com/2019/29/105238/",
+    "outlet": "Khabarhub",
+    "date": "2019-11-29",
+    "kind": "top_story"
+   }
+  },
+  {
+   "year": 2018,
+   "title": "Gagan Thapa",
+   "sentence": "Thapa was critical of the Information Technology Bill on grounds of it \"curtailing the fundamental rights of people to freedom of expression and opinion, and was hence against the spirit of the constitution.\" On 29 November 2018, Thapa had called for a civil disobedience against the 4 day odd-even traffic rule issued to manage the Asia Pacific Summit 2018 by the government.",
+   "kind": "event",
+   "listed": false,
+   "description": "Nepali politician (born 1976)",
+   "lead": false,
+   "links": 0,
+   "score": 0.6,
+   "also": [],
+   "news": null,
+   "url": "https://en.wikipedia.org/wiki/Gagan_Thapa"
+  },
+  {
+   "year": 2017,
+   "title": "",
+   "sentence": "अर्घाखाँची जाँदै गरेको बस त्रिशूलीमा खस्यो, ६ काे मृत्यु",
+   "kind": "top_story",
+   "listed": false,
+   "links": 4,
+   "score": 1.609,
+   "outlets": [
+    "Clickmandu",
+    "Imagekhabar",
+    "News of Nepal",
+    "Onlinekhabar"
+   ],
+   "article_count": 10,
+   "news": {
+    "title": "अर्घाखाँची जाँदै गरेको बस त्रिशूलीमा खस्यो, ६ काे मृत्यु",
+    "url": "https://www.onlinekhabar.com/2017/11/642481/%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%98%e0%a4%be%e0%a4%96%e0%a4%be%e0%a4%81%e0%a4%9a%e0%a5%80-%e0%a4%9c%e0%a4%be%e0%a4%81%e0%a4%a6%e0%a5%88-%e0%a4%97%e0%a4%b0%e0%a5%87%e0%a4%95%e0%a5%8b-%e0%a4%ac",
+    "outlet": "Onlinekhabar",
+    "date": "2017-11-29",
+    "kind": "top_story"
+   }
+  },
+  {
+   "year": 2016,
+   "title": "",
+   "sentence": "Constitution Amendment: Ruling ally Congress wants Madheshi Morcha to own govt proposal",
+   "kind": "top_story",
+   "listed": false,
+   "links": 2,
+   "score": 1.099,
+   "outlets": [
+    "Imagekhabar",
+    "Onlinekhabar English"
+   ],
+   "article_count": 8,
+   "news": {
+    "title": "Constitution Amendment: Ruling ally Congress wants Madheshi Morcha to own govt proposal",
+    "url": "https://english.onlinekhabar.com/constitution-amendment-ruling-ally-congress-wants-madheshi-morcha-govt-proposal.html",
+    "outlet": "Onlinekhabar English",
+    "date": "2016-11-29",
+    "kind": "top_story"
+   }
+  },
+  {
+   "year": 2015,
+   "title": "",
+   "sentence": "Enough is enough: As the tortuous negotiations over Madhesi demands for changes in the constitution drag on in Kathmandu, and 28 million people reel under a…",
+   "kind": "weekly",
+   "listed": false,
+   "links": 0,
+   "score": 0.3,
+   "url": "",
+   "news": {
+    "title": "Enough is enough: As the tortuous negotiations over Madhesi demands for changes in the constitution drag on in Kathmandu, and 28 million people reel under a…",
+    "url": "https://archive.nepalitimes.com/enough-is-enough",
+    "outlet": "Nepali Times #785",
+    "date": "2015-12-04",
+    "kind": "nepalitimes"
+   }
+  },
+  {
+   "year": 2014,
+   "title": "Communist Party of Nepal (Revolutionary Maoist)",
+   "sentence": "The new party was formed on 29 November 2014 as the Communist Party of Nepal Maoist.",
+   "kind": "event",
+   "listed": false,
+   "description": "Nepalese political party founded in 2014",
+   "lead": true,
+   "links": 0,
+   "score": 0.7,
+   "also": [],
+   "news": {
+    "title": "Nepal’s sick hospitals: Kantipur, 29 November",
+    "url": "https://archive.nepalitimes.com/nepals-sick-hospitals",
+    "outlet": "Nepali Times #735",
+    "date": "2014-12-05",
+    "kind": "nepalitimes"
+   },
+   "url": "https://en.wikipedia.org/wiki/Communist_Party_of_Nepal_(Revolutionary_Maoist)"
+  },
+  {
+   "year": 2013,
+   "title": "",
+   "sentence": "Uphill task: As the election euphoria evaporates, it is down to realpolitik again. The first test of whether the victorious NC and UML have turned a new leaf…",
+   "kind": "weekly",
+   "listed": false,
+   "links": 0,
+   "score": 0.3,
+   "url": "",
+   "news": {
+    "title": "Uphill task: As the election euphoria evaporates, it is down to realpolitik again. The first test of whether the victorious NC and UML have turned a new leaf…",
+    "url": "https://archive.nepalitimes.com/uphill-task",
+    "outlet": "Nepali Times #683",
+    "date": "2013-11-29",
+    "kind": "nepalitimes"
+   }
+  },
+  {
+   "year": 2012,
+   "title": "Manisha Koirala",
+   "sentence": "On 29 November 2012, media news reported that Koirala had been diagnosed with ovarian cancer.",
+   "kind": "event",
+   "listed": false,
+   "description": "Nepalese actress (born 1970)",
+   "lead": false,
+   "links": 0,
+   "score": 0.4,
+   "also": [],
+   "news": {
+    "title": "Manisha Koirala diagnosed with cancer: Reports",
+    "url": "https://timesofindia.indiatimes.com/entertainment/bollywood/news-interviews/Manisha-Koirala-diagnosed-with-cancer-Reports/articleshow/17414131.cms",
+    "outlet": "The Times of India",
+    "date": "2012-11-29",
+    "kind": "cited"
+   },
+   "url": "https://en.wikipedia.org/wiki/Manisha_Koirala"
+  },
+  {
+   "year": 2011,
+   "title": "",
+   "sentence": "Awesome chance: When the history of the wasted years after the May 2008 elections is written, it will not be kind on Pushpa Kamal Dahal. The heavily-garlanded…",
+   "kind": "weekly",
+   "listed": false,
+   "links": 0,
+   "score": 0.3,
+   "url": "",
+   "news": {
+    "title": "Awesome chance: When the history of the wasted years after the May 2008 elections is written, it will not be kind on Pushpa Kamal Dahal. The heavily-garlanded…",
+    "url": "https://archive.nepalitimes.com/awesome-chance",
+    "outlet": "Nepali Times #581",
+    "date": "2011-12-02",
+    "kind": "nepalitimes"
+   }
+  },
+  {
+   "year": 2010,
+   "title": "",
+   "sentence": "Long road ahead: BIJAY KUMAR MAHATO/RSS Travellers between Birganj and Raxaul make use of local transportation",
+   "kind": "weekly",
+   "listed": false,
+   "links": 0,
+   "score": 0.3,
+   "url": "",
+   "news": {
+    "title": "Long road ahead: BIJAY KUMAR MAHATO/RSS Travellers between Birganj and Raxaul make use of local transportation",
+    "url": "https://archive.nepalitimes.com/long-road-ahead",
+    "outlet": "Nepali Times #530",
+    "date": "2010-12-03",
+    "kind": "nepalitimes"
+   }
+  },
+  {
+   "year": 2009,
+   "title": "Mount Everest",
+   "sentence": "Nepal announces it will hold a cabinet meeting on Mount Everest to highlight the effect of global warming on glaciers.",
+   "kind": "event",
+   "listed": true,
+   "lead": true,
+   "source": "current_events",
+   "links": 0,
+   "score": 1.4,
+   "also": [],
+   "news": {
+    "title": "BBC report",
+    "url": "http://news.bbc.co.uk/1/hi/world/south_asia/8385170.stm",
+    "outlet": "BBC",
+    "date": "2009-11-29",
+    "kind": "current_events"
+   },
+   "url": "https://en.wikipedia.org/wiki/Mount_Everest"
+  },
+  {
+   "year": 2008,
+   "title": "",
+   "sentence": "Red carpet: If Nepal's tourism slogan ('the visitor is god') is anything to go by, we've had an entire pantheon of foreign dignitaries passing through…",
+   "kind": "weekly",
+   "listed": false,
+   "links": 0,
+   "score": 0.3,
+   "url": "",
+   "news": {
+    "title": "Red carpet: If Nepal's tourism slogan ('the visitor is god') is anything to go by, we've had an entire pantheon of foreign dignitaries passing through…",
+    "url": "https://archive.nepalitimes.com/red-carpet",
+    "outlet": "Nepali Times #428",
+    "date": "2008-12-05",
+    "kind": "nepalitimes"
+   }
+  },
+  {
+   "year": 2007,
+   "title": "",
+   "sentence": "Farewell to arms?: Time for the Maoists to decide: house or jungle",
+   "kind": "weekly",
+   "listed": false,
+   "links": 0,
+   "score": 0.3,
+   "url": "",
+   "news": {
+    "title": "Farewell to arms?: Time for the Maoists to decide: house or jungle",
+    "url": "https://archive.nepalitimes.com/farewell-to-arms",
+    "outlet": "Nepali Times #376",
+    "date": "2007-11-30",
+    "kind": "nepalitimes"
+   }
+  },
+  {
+   "year": 2005,
+   "title": "",
+   "sentence": "On the move: The country has entered a critical phase, as the people wait for the 12-point understanding between the Maoists and political parties to kick in…",
+   "kind": "weekly",
+   "listed": false,
+   "links": 0,
+   "score": 0.3,
+   "url": "",
+   "news": {
+    "title": "On the move: The country has entered a critical phase, as the people wait for the 12-point understanding between the Maoists and political parties to kick in…",
+    "url": "https://archive.nepalitimes.com/on-the-move-1",
+    "outlet": "Nepali Times #275",
+    "date": "2005-12-02",
+    "kind": "nepalitimes"
+   }
+  },
+  {
+   "year": 2004,
+   "title": "",
+   "sentence": "Blocked artery: For a month now, western Nepal remains cut off by landmined highways",
+   "kind": "weekly",
+   "listed": false,
+   "links": 0,
+   "score": 0.3,
+   "url": "",
+   "news": {
+    "title": "Blocked artery: For a month now, western Nepal remains cut off by landmined highways",
+    "url": "https://archive.nepalitimes.com/blocked-artery",
+    "outlet": "Nepali Times #224",
+    "date": "2004-12-03",
+    "kind": "nepalitimes"
+   }
+  },
+  {
+   "year": 2003,
+   "title": "",
+   "sentence": "Maoists withdraw strike: Maoist students Saturday withdrew an indefinite strike in schools in Bheri and Karnali anchals in far west Nepal to press for the release of central student leaders, including general secretary Himal Sharma, Kantipur FM said quoting a statement of the student organisation.",
+   "kind": "day_news",
+   "listed": false,
+   "links": 0,
+   "score": 0.5,
+   "url": "",
+   "also": [
+    {
+     "title": "",
+     "sentence": "RPP dispute will not affect govt.",
+     "kind": "day_news"
+    },
+    {
+     "title": "",
+     "sentence": "Maoists kill policeman",
+     "kind": "day_news"
+    },
+    {
+     "title": "",
+     "sentence": "TAN celebrates golden jubilee",
+     "kind": "day_news"
+    }
+   ],
+   "news": {
+    "title": "Maoists withdraw strike",
+    "url": "https://web.archive.org/web/20040224203241/http://www.nepalnews.com.np:80/archive/2003/november/arc928.htm",
+    "outlet": "nepalnews.com",
+    "date": "2003-11-29",
+    "kind": "wayback"
+   }
+  },
+  {
+   "year": 2002,
+   "title": "",
+   "sentence": "Indian scholarship scheme for Nepal: India has launched a new scholarship scheme for Nepali students called the Golden Jubilee Scholarship Scheme and has been launched to mark the Golden Jubilee of Indo-Nepal Economic Cooperation which commenced in 1951-52, the Indian Embassy said Friday.",
+   "kind": "day_news",
+   "listed": false,
+   "links": 0,
+   "score": 0.5,
+   "url": "",
+   "also": [
+    {
+     "title": "",
+     "sentence": "Eight Maoists killed, other details",
+     "kind": "day_news"
+    },
+    {
+     "title": "",
+     "sentence": "NC clarification",
+     "kind": "day_news"
+    },
+    {
+     "title": "",
+     "sentence": "SAFTA meet begins",
+     "kind": "day_news"
+    }
+   ],
+   "news": {
+    "title": "Indian scholarship scheme for Nepal",
+    "url": "https://web.archive.org/web/20030315133926/http://www.nepalnews.com.np:80/archive/2002/november/arc537.htm",
+    "outlet": "nepalnews.com",
+    "date": "2002-11-29",
+    "kind": "wayback"
+   }
+  },
+  {
+   "year": 2001,
+   "title": "",
+   "sentence": "Curfew slapped in Gorkha and Salyan: A night curfew has been slapped on Gorkha Bazzar and Khalanga, the district headquarters of Salyan district Thursday, state-owned Radio Nepal said quoting the local administration.",
+   "kind": "day_news",
+   "listed": false,
+   "links": 0,
+   "score": 0.5,
+   "url": "",
+   "also": [
+    {
+     "title": "",
+     "sentence": "CPN-UML holds Maoists responsible for current situation",
+     "kind": "day_news"
+    },
+    {
+     "title": "",
+     "sentence": "Eleven Maoists killed in Dang",
+     "kind": "day_news"
+    },
+    {
+     "title": "",
+     "sentence": "PM Deuba inaugurates 5th Nepal-China Non-governmental Cooperation Forum meet",
+     "kind": "day_news"
+    }
+   ],
+   "news": {
+    "title": "Curfew slapped in Gorkha and Salyan",
+    "url": "https://web.archive.org/web/20011212154252/http://www.nepalnews.com.np:80/archive/2001/november/arc298.htm",
+    "outlet": "nepalnews.com",
+    "date": "2001-11-29",
+    "kind": "wayback"
+   }
+  },
+  {
+   "year": 2000,
+   "title": "",
+   "sentence": "‘Nepal oil corruption’: In Nepal oil and water mix. So do kerosene and petrol, water and diesel. A few people get rich quick, the Nepali people lose out.",
+   "kind": "weekly",
+   "listed": false,
+   "links": 0,
+   "score": 0.3,
+   "url": "",
+   "news": {
+    "title": "‘Nepal oil corruption’: In Nepal oil and water mix. So do kerosene and petrol, water and diesel. A few people get rich quick, the Nepali people lose out.",
+    "url": "https://archive.nepalitimes.com/nepal-oil-corruption-2",
+    "outlet": "Nepali Times #19",
+    "date": "2000-12-01",
+    "kind": "nepalitimes"
+   }
+  },
+  {
+   "year": 1998,
+   "title": "Pushkar Shah",
+   "sentence": "On November 29, 1998 he set off from Dolakha Town, Nepal at the age of 25, for a world bicycle trek.",
+   "kind": "event",
+   "listed": false,
+   "description": "",
+   "lead": true,
+   "links": 0,
+   "score": 0.0,
+   "also": [],
+   "news": null,
+   "url": "https://en.wikipedia.org/wiki/Pushkar_Shah"
+  },
+  {
+   "year": 1945,
+   "title": "Juddha Shumsher Jung Bahadur Rana",
+   "sentence": "Field Marshal Shri Shri Shri Maharaja Sir Juddha Shumsher Jung Bahadur Rana (Nepali: जुद्ध शम्शेर जङ्गबहादुर राणा) GCB GCSI GCIE (19 April 1875 in Narayanhity Palace, Kathmandu – 20 November 1952 in Dehradun, India) was the Prime Minister of Nepal from 1 September 1932 to 29 November 1945 as the head of the Rana dynasty.",
+   "kind": "event",
+   "listed": false,
+   "description": "Prime Minister of Nepal from 1932 to 1945",
+   "lead": true,
+   "links": 0,
+   "score": 0.0,
+   "also": [
+    {
+     "title": "Padma Shumsher Jung Bahadur Rana",
+     "sentence": "Maharaja Sir Padma Shumsher Jung Bahadur Rana (Nepali: पद्म शम्शेर जङ्गबहादुर राणा; 5 December 1882 – Calcutta, India, 11 April 1961) was the hereditary prime minister of Nepal and Maharaja of Lamjung and Kaski from 29 November 1945 to 30 April 1948 as the head of the Rana dynasty.",
+     "kind": "event"
+    }
+   ],
+   "news": null,
+   "url": "https://en.wikipedia.org/wiki/Juddha_Shumsher_Jung_Bahadur_Rana"
+  },
+  {
+   "year": 1935,
+   "title": "Nisthananda Bajracharya",
+   "sentence": "Nisthananda Bajracharya (Nepali: निष्ठानन्द बज्राचार्य) (9 December 1858 – 29 November 1935) was a Nepalese writer who marked a turning point in Nepal Bhasa literature by breaking away from the classical style and writing prose in colloquial language.",
+   "kind": "death",
+   "listed": false,
+   "description": "Nepalese writer (1858–1935)",
+   "lead": true,
+   "links": 0,
+   "score": 0.0,
+   "also": [],
+   "news": null,
+   "url": "https://en.wikipedia.org/wiki/Nisthananda_Bajracharya"
+  },
+  {
+   "year": 1927,
+   "title": "Kedar Nath Neupane",
+   "sentence": "Kedar Nath Neupane (Nepali: केदारनाथ न्यौपाने) (29 November 1927 - 13 October 1971) was a Nepalese educator and author.",
+   "kind": "birth",
+   "listed": false,
+   "description": "Nepalese educator and author",
+   "lead": true,
+   "links": 0,
+   "score": 0.0,
+   "also": [],
+   "news": null,
+   "url": "https://en.wikipedia.org/wiki/Kedar_Nath_Neupane"
+  }
+ ]
+}
